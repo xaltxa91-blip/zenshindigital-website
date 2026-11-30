@@ -8,6 +8,63 @@
 
 POSTS = [
   dict(
+    slug="google-ads-manager-accounts-limit-3",
+    date="2026-12-01",
+    modified="2026-12-01",
+    platform="Google Ads",
+    title="Google Ads now caps each client account at 3 linked manager accounts",
+    seo_title="Google Ads Manager Account (MCC) Limit: 3 per Client Account, Down from 5",
+    description="Google Ads Help now says a client account can have up to 3 manager accounts (MCCs) linked directly to it, down from 5. Google hasn't said when the limit took effect or what happens to accounts with more than 3 managers.",
+    image=None,
+    takeaways=[
+      "Google Ads Help now says a client account can have up to 3 manager accounts linked directly to it.",
+      "The previous version of the help page gave the limit as 5.",
+      "The page does not say when the new limit took effect.",
+      "It also doesn't say what happens to client accounts that already have more than 3 managers linked.",
+    ],
+    body="""
+<p>Google has updated its Google Ads help documentation on manager accounts. The help page <strong>“About manager linking and unlinking errors”</strong> now says: <em>“Client accounts can only have up to 3 manager accounts linked directly to them.”</em> According to The PPC Times, which detected the change on <strong>November 24, 2026</strong>, the previous version of the page gave the limit as <strong>5</strong>.</p>
+
+<h2>What changed</h2>
+<div class="tbl"><table>
+  <thead><tr><th></th><th>Before</th><th>Now</th></tr></thead>
+  <tbody>
+    <tr><td>Manager accounts linked directly to one client account</td><td>Up to 5</td><td>Up to 3</td></tr>
+  </tbody>
+</table></div>
+
+<h2>What is not stated yet</h2>
+<ul>
+  <li><strong>Effective date:</strong> the help page does not say when the new limit took effect.</li>
+  <li><strong>Existing links:</strong> it does not say what happens to client accounts that already have more than 3 manager accounts linked.</li>
+</ul>
+
+<h2>Who it affects</h2>
+<p>Manager accounts (often called MCCs) are used by agencies, freelancers and in-house teams to manage several Google Ads accounts. A client account that works with several partners, for example a media agency, a tracking partner and an in-house team, each with its own manager account, now has less room for additional links.</p>
+
+<h2>How to check your manager links</h2>
+<ol>
+  <li>In the client's Google Ads account, open <strong>Admin → Access and security</strong>.</li>
+  <li>Open the <strong>Managers</strong> tab to see which manager accounts are linked.</li>
+  <li>Remove links that are no longer needed, for example from former agencies or partners.</li>
+</ol>
+""",
+    faq=[
+      ("How many manager accounts can be linked to a Google Ads account?",
+       "According to Google Ads Help, a client account can have up to 3 manager accounts linked directly to it."),
+      ("What was the previous limit?",
+       "The previous version of the help page gave the limit as 5 manager accounts."),
+      ("When does the new limit apply?",
+       "Google's help page does not say when the new limit took effect."),
+      ("What happens if my account already has more than 3 managers?",
+       "Google hasn't said. The help page doesn't address accounts that already have more than 3 manager accounts linked."),
+    ],
+    sources=[
+      ("Google Ads Help: About manager linking and unlinking errors", "https://support.google.com/google-ads/answer/9626114?hl=en"),
+      ("The PPC Times: Google Ads Help now caps client accounts at 3 linked manager accounts", "https://ppctimes.com/news/google-ads-manager-accounts-per-client-limit-3"),
+    ],
+  ),
+  dict(
     slug="chatgpt-ads-reach-frequency-metrics",
     date="2026-11-27",
     modified="2026-11-27",
