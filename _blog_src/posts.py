@@ -23,10 +23,10 @@ POSTS = [
       "The figures are early, percentage-only and unaudited, and they cover requests, not purchases.",
     ],
     body="""
-<p>AI shopping agents grew faster than human visitors on <strong>Black Friday 2026</strong> (November 27), according to early data from <strong>DataDome</strong>, a bot-security company. DataDome shared the figures on November 30, 2026, and PPC Land reported on them.</p>
+<p>AI shopping agents grew faster than human visitors on <strong>Black Friday 2026</strong> (November 27), according to <strong>DataDome</strong>, a bot-security company. DataDome shared early figures on November 30, 2026, and published its report on December 1, based on its network data for retail sites from November 22 to 30, 2026.</p>
 
 <h2>The numbers</h2>
-<p>Compared with “the days before the sales”, on retailer websites protected by DataDome:</p>
+<p>Compared with the pre-sale baseline, on retail websites protected by DataDome:</p>
 <div class="tbl"><table>
   <thead><tr><th>Metric</th><th>Change on Black Friday</th></tr></thead>
   <tbody>
@@ -36,20 +36,43 @@ POSTS = [
   </tbody>
 </table></div>
 
+<p>According to DataDome, other bot traffic stayed close to baseline on Black Friday, so the increase was specific to AI agents.</p>
+
 <h2>Meta's Muse led the agent traffic</h2>
 <ul>
   <li><strong>53%</strong> of AI agent traffic on retail sites on Black Friday came from Meta's Muse.</li>
   <li><strong>49%</strong> of agent cart and checkout requests on Black Friday came from Muse.</li>
   <li><strong>58%</strong> of agent cart and checkout requests over the following weekend came from Muse.</li>
 </ul>
+<h2>Other AI agents at checkout</h2>
+<ul>
+  <li><strong>Claude (Anthropic):</strong> 27% of agent cart and checkout requests, more than double its share of overall agent traffic.</li>
+  <li><strong>Instinct:</strong> 13% of cart and checkout requests.</li>
+  <li><strong>ChatGPT (OpenAI):</strong> about a fifth of agent requests overall, but under a tenth of checkout requests.</li>
+</ul>
+
+<h2>AI-referred shopping sessions</h2>
+<p>Separately from agents browsing on their own, AI-referred shopping sessions (people clicking through from an AI assistant) grew 44% on Black Friday compared with the days before. ChatGPT drove 95.3% of them, Gemini 3.8% and Perplexity 0.7%.</p>
+
+<h2>Cyber Monday</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Cyber Monday (Nov 30) vs Nov 22–25 average</th><th>Change</th></tr></thead>
+  <tbody>
+    <tr><td>AI agent traffic</td><td>+27%</td></tr>
+    <tr><td>Human traffic</td><td>+24%</td></tr>
+    <tr><td>Other bots</td><td>+11%</td></tr>
+    <tr><td>Agent checkout and payment requests</td><td>+52%</td></tr>
+  </tbody>
+</table></div>
+
 <p>Meta's Muse is an AI agent that can shop on a person's behalf. On November 24, 2026, Walmart announced that Muse can help shoppers find items, build a basket and complete their purchase.</p>
 
 <h2>What the data doesn't show</h2>
 <ul>
   <li><strong>No purchases:</strong> the figures are requests to pages, not orders. DataDome reports no orders, conversions or revenue.</li>
-  <li><strong>Baseline:</strong> the “days before the sales” are not specified, and the comparison is not year-over-year.</li>
+  <li><strong>Baseline:</strong> the dates of the Black Friday baseline are not specified, and the comparison is not year-over-year.</li>
   <li><strong>Sample:</strong> the data covers retailers protected by DataDome. The number of retailers, their names and their countries have not been disclosed.</li>
-  <li><strong>Definitions:</strong> DataDome defines AI agents as software that browses on a person's instruction. It's not clear whether Meta's crawlers are counted, or how Muse traffic was identified.</li>
+  <li><strong>Definitions:</strong> the report doesn't formally define AI agents or say whether crawlers are included, and it doesn't explain how Muse traffic was identified.</li>
   <li><strong>Source:</strong> these are early, percentage-only figures from a vendor that sells traffic management products, and they have not been independently audited.</li>
 </ul>
 
@@ -67,6 +90,7 @@ POSTS = [
        "The figures are early and percentage-only, from a bot-security vendor, and have not been independently audited."),
     ],
     sources=[
+      ("DataDome: AI Agents Outpaced Humans During Black Friday 2026 (December 1, 2026)", "https://datadome.co/threat-research/ai-agents-outpaced-humans-during-black-friday-2026/"),
       ("PPC Land: AI agents outgrew human visitors 47% to 28% on Black Friday, DataDome finds", "https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/"),
       ("Walmart: Black Friday deals with Meta Muse (November 24, 2026)", "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"),
     ],
