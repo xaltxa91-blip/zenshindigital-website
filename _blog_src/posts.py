@@ -8,6 +8,70 @@
 
 POSTS = [
   dict(
+    slug="ai-shopping-agents-black-friday-2026-datadome",
+    date="2026-12-02",
+    modified="2026-12-02",
+    platform="AI Agents",
+    title="AI shopping agents grew faster than human visitors on Black Friday 2026",
+    seo_title="AI Shopping Agents on Black Friday 2026: +47% Agent Traffic vs +28% Humans (DataDome)",
+    description="DataDome reports that AI agent traffic to the retailers it protects rose 47% on Black Friday 2026, against 28% for human traffic. Agent requests to cart and checkout pages rose 77%, and Meta's Muse made up 53% of agent traffic.",
+    image=None,
+    takeaways=[
+      "AI agent traffic to retailers protected by DataDome rose 47% on Black Friday, compared with the days before the sales. Human traffic rose 28%.",
+      "Agent requests to cart and checkout pages rose 77%.",
+      "Meta's Muse made up 53% of AI agent traffic on retail sites on Black Friday.",
+      "The figures are early, percentage-only and unaudited, and they cover requests, not purchases.",
+    ],
+    body="""
+<p>AI shopping agents grew faster than human visitors on <strong>Black Friday 2026</strong> (November 27), according to early data from <strong>DataDome</strong>, a bot-security company. DataDome shared the figures on November 30, 2026, and PPC Land reported on them.</p>
+
+<h2>The numbers</h2>
+<p>Compared with “the days before the sales”, on retailer websites protected by DataDome:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Metric</th><th>Change on Black Friday</th></tr></thead>
+  <tbody>
+    <tr><td>AI agent traffic</td><td>+47%</td></tr>
+    <tr><td>Human traffic</td><td>+28%</td></tr>
+    <tr><td>AI agent requests to cart and checkout pages</td><td>+77%</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Meta's Muse led the agent traffic</h2>
+<ul>
+  <li><strong>53%</strong> of AI agent traffic on retail sites on Black Friday came from Meta's Muse.</li>
+  <li><strong>49%</strong> of agent cart and checkout requests on Black Friday came from Muse.</li>
+  <li><strong>58%</strong> of agent cart and checkout requests over the following weekend came from Muse.</li>
+</ul>
+<p>Meta's Muse is an AI agent that can shop on a person's behalf. On November 24, 2026, Walmart announced that Muse can help shoppers find items, build a basket and complete their purchase.</p>
+
+<h2>What the data doesn't show</h2>
+<ul>
+  <li><strong>No purchases:</strong> the figures are requests to pages, not orders. DataDome reports no orders, conversions or revenue.</li>
+  <li><strong>Baseline:</strong> the “days before the sales” are not specified, and the comparison is not year-over-year.</li>
+  <li><strong>Sample:</strong> the data covers retailers protected by DataDome. The number of retailers, their names and their countries have not been disclosed.</li>
+  <li><strong>Definitions:</strong> DataDome defines AI agents as software that browses on a person's instruction. It's not clear whether Meta's crawlers are counted, or how Muse traffic was identified.</li>
+  <li><strong>Source:</strong> these are early, percentage-only figures from a vendor that sells traffic management products, and they have not been independently audited.</li>
+</ul>
+
+<h2>What it means for measurement</h2>
+<p>AI agents that browse product pages and reach cart and checkout pages can appear in website analytics alongside human visitors, or be filtered out as bots, depending on the setup. When traffic, add-to-cart or checkout numbers change, it's worth checking how your analytics tools and bot filters classify agent sessions.</p>
+""",
+    faq=[
+      ("How much did AI agent traffic grow on Black Friday 2026?",
+       "According to DataDome, AI agent traffic to the retailers it protects rose 47% on Black Friday compared with the days before the sales, while human traffic rose 28%."),
+      ("Which AI agent drove the most Black Friday traffic?",
+       "Meta's Muse, which made up 53% of AI agent traffic on retail sites on Black Friday, according to DataDome."),
+      ("Did AI agents make purchases?",
+       "DataDome's figures cover requests to cart and checkout pages, which rose 77%. It reported no orders, conversions or revenue."),
+      ("How reliable is the data?",
+       "The figures are early and percentage-only, from a bot-security vendor, and have not been independently audited."),
+    ],
+    sources=[
+      ("PPC Land: AI agents outgrew human visitors 47% to 28% on Black Friday, DataDome finds", "https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/"),
+      ("Walmart: Black Friday deals with Meta Muse (November 24, 2026)", "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"),
+    ],
+  ),
+  dict(
     slug="google-ads-manager-accounts-limit-3",
     date="2026-12-01",
     modified="2026-12-01",
