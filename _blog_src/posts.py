@@ -8,6 +8,69 @@
 
 POSTS = [
   dict(
+    slug="google-ads-featured-actions-landing-page-bar",
+    date="2026-12-03",
+    modified="2026-12-03",
+    platform="Google Ads",
+    title="Google Ads featured actions: a Call, WhatsApp or Request demo bar on your landing page",
+    seo_title="Google Ads Featured Actions: Contact Bar on Your Landing Page, On by Default",
+    description="Google Ads featured actions show a communication bar with actions like Call, WhatsApp or Request demo at the top of your website when people arrive from a Search ad in the Google Search app. It's on by default for eligible campaigns. Here's who it affects and how to switch it off.",
+    image=None,
+    takeaways=[
+      "Featured actions show a communication bar at the top of your website when people arrive from your Search ad in the Google Search app.",
+      "Google picks a relevant action per visitor, for example Call, WhatsApp or Request demo.",
+      "It's on by default for eligible campaigns.",
+      "Switch it off in Admin → Account settings → Featured actions.",
+    ],
+    body="""
+<p>Google Ads has published a new help page, <strong>“About featured actions”</strong>. According to Google, <em>“Featured actions show a communication bar on your website when visitors arrive from your search ad.”</em> Search Engine Roundtable reported the new help document on December 1, 2026.</p>
+
+<h2>How featured actions work</h2>
+<ul>
+  <li><strong>Where:</strong> when someone taps your ad headline in the <strong>Google Search app</strong>, your landing page opens with a banner at the top.</li>
+  <li><strong>Which actions:</strong> Google gives “Call”, “WhatsApp” and “Request demo” as examples. Dynamic selection picks a relevant action for each visitor.</li>
+  <li><strong>Tracking:</strong> conversions are tracked automatically, without adding tag code.</li>
+  <li><strong>Cost:</strong> you pay nothing extra when visitors tap the banner, only for the initial ad click.</li>
+</ul>
+
+<h2>On by default for eligible campaigns</h2>
+<p>Google states: <em>“Featured actions turn on by default for eligible campaigns.”</em> A campaign is eligible if:</p>
+<ul>
+  <li>it has at least one biddable communication conversion action, such as phone call leads, leads from messages or submitted lead forms,</li>
+  <li>it doesn't use website call tracking through the Google tag, and</li>
+  <li>the account hasn't opted out in its account settings.</li>
+</ul>
+
+<h2>How to switch featured actions off</h2>
+<ol>
+  <li>In Google Ads, open the <strong>Admin</strong> menu and go to <strong>Account settings</strong>.</li>
+  <li>Expand the <strong>Featured actions</strong> section.</li>
+  <li>Select <strong>Off</strong> for each action you don't want to show.</li>
+</ol>
+
+<h2>What is not stated</h2>
+<ul>
+  <li>Which countries the feature is available in, and the rollout timing.</li>
+  <li>Whether it applies to mobile, desktop or both, beyond the Google Search app.</li>
+  <li>A full list of possible actions.</li>
+</ul>
+""",
+    faq=[
+      ("What are featured actions in Google Ads?",
+       "A communication bar that Google Ads shows at the top of your website when people arrive from your Search ad in the Google Search app, with an action such as Call, WhatsApp or Request demo."),
+      ("Are featured actions on by default?",
+       "Yes. Google says featured actions turn on by default for eligible campaigns."),
+      ("How do I turn off featured actions?",
+       "Go to Account settings in the Admin menu, expand the Featured actions section and select Off for each action."),
+      ("Do clicks on the featured actions bar cost extra?",
+       "No. According to Google, you pay nothing extra when visitors tap the banner, only for the initial ad click."),
+    ],
+    sources=[
+      ("Google Ads Help: About featured actions", "https://support.google.com/google-ads/answer/18952588?hl=en"),
+      ("Search Engine Roundtable: New Google Ads Featured Actions", "https://www.seroundtable.com/google-ads-featured-actions-42655.html"),
+    ],
+  ),
+  dict(
     slug="ai-shopping-agents-black-friday-2026-datadome",
     date="2026-12-02",
     modified="2026-12-02",
