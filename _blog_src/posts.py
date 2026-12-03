@@ -8,6 +8,77 @@
 
 POSTS = [
   dict(
+    slug="google-analytics-eea-ip-addresses-google-ads-2027",
+    date="2026-12-04",
+    modified="2026-12-04",
+    platform="Google Ads",
+    title="From February 1, 2027, Google Analytics will pass EEA, UK and Swiss visitor IPs to Google Ads",
+    seo_title="GA4 IP Addresses to Google Ads in the EEA, UK & Switzerland from Feb 1, 2027",
+    description="From February 1, 2027, IP addresses collected by the Google Analytics tag and Firebase SDK from users in the EEA, UK and Switzerland can flow, encrypted, to linked Google Ads accounts for ads measurement and personalization. Here's what changes and what Google requires.",
+    image=None,
+    takeaways=[
+      "From February 1, 2027, Google Ads can use IP addresses collected by a linked Google Analytics property from users in the EEA, UK and Switzerland.",
+      "The IPs come from the Google Analytics tag and the Firebase SDK, and are encrypted.",
+      "Google Ads can use them for ads measurement and personalization, under your Google Ads settings and terms.",
+      "Google requires legally valid consent where required from users in the EEA, UK and Switzerland.",
+    ],
+    body="""
+<p>Google has notified Google Analytics users of a change for Europe. In an email dated <strong>December 2, 2026</strong>, titled “Use Google Analytics signals for Google Ads in Europe, the UK, and Switzerland”, the Google Analytics Team wrote: <em>“Starting February 01, 2027, Google Ads can use IP addresses collected from your linked Google Analytics property for measurement and personalization.”</em> PPC Land reported the email on December 3.</p>
+
+<h2>What changes on February 1, 2027</h2>
+<ul>
+  <li><strong>Data:</strong> IP addresses collected by the <strong>Google Analytics tag</strong> on websites and the <strong>Firebase SDK</strong> in apps.</li>
+  <li><strong>Users:</strong> visitors in the <strong>European Economic Area (EEA), the UK and Switzerland</strong>.</li>
+  <li><strong>Condition:</strong> the Google Analytics property must be <strong>linked to a Google Ads account</strong>.</li>
+  <li><strong>Use:</strong> ads measurement and personalization, “in accordance with your Google Ads setting and terms of service.”</li>
+  <li><strong>Security:</strong> according to the email, “IP addresses are always encrypted and stored with privacy enhancing technologies.”</li>
+</ul>
+
+<h2>What stays the same in Google Analytics</h2>
+<p>Google Analytics continues to use these IP addresses only to derive approximate location. The email states: <em>“After geolocation processing, IP addresses are not logged or stored within Google Analytics.”</em></p>
+
+<h2>Google's consent requirements</h2>
+<ul>
+  <li>Businesses must <em>“obtain legally valid consent where required from end users in the EEA, the UK, and Switzerland.”</em></li>
+  <li>They must include <em>“a prominent link in your disclosures”</em> explaining how Google processes end-user data.</li>
+  <li>Google's EU User Consent Policy FAQ says consent obligations apply, for example, to the use of IP addresses for ads personalization or ads measurement.</li>
+</ul>
+
+<h2>Controls</h2>
+<p>According to PPC Land, the email describes no new toggle, opt-in or opt-out. The only control it names is truncating or redacting IP addresses with server-side Google Tag Manager.</p>
+
+<h2>Still unclear</h2>
+<ul>
+  <li>Whether IPs from visitors who decline consent will flow to Google Ads.</li>
+  <li>How long the IPs are retained, and which privacy-enhancing technology is used.</li>
+  <li>Whether any setting other than server-side truncation stops the flow.</li>
+</ul>
+
+<h2>What to check before February 1</h2>
+<ol>
+  <li>Which Google Analytics properties are linked to Google Ads accounts.</li>
+  <li>Your consent banner and Consent Mode setup for EEA, UK and Swiss visitors.</li>
+  <li>Your privacy policy disclosures about Google's data processing.</li>
+</ol>
+<p>This article is for information only and is not legal advice.</p>
+""",
+    faq=[
+      ("When will Google Analytics send EEA IP addresses to Google Ads?",
+       "From February 1, 2027, for Google Analytics properties linked to a Google Ads account."),
+      ("Which regions are affected?",
+       "The European Economic Area (EEA), the UK and Switzerland."),
+      ("Does Google Analytics store European IP addresses?",
+       "No. According to Google, after geolocation processing, IP addresses are not logged or stored within Google Analytics."),
+      ("Can I opt out?",
+       "Google's email describes no new opt-out setting. The only control it names is truncating or redacting IP addresses with server-side Google Tag Manager."),
+    ],
+    sources=[
+      ("PPC Land: Google Ads gets European visitor IP addresses from Analytics in 2027 (December 3, 2026)", "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/"),
+      ("Google: EU User Consent Policy help", "https://www.google.com/about/company/user-consent-policy-help/"),
+      ("Google Analytics Help: EU, Switzerland, or UK-focused data and privacy", "https://support.google.com/analytics/answer/12017362?hl=en"),
+    ],
+  ),
+  dict(
     slug="google-ads-featured-actions-landing-page-bar",
     date="2026-12-03",
     modified="2026-12-03",
