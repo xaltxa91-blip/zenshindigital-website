@@ -8,6 +8,69 @@
 
 POSTS = [
   dict(
+    slug="google-shopping-ads-italy-removed-december-16",
+    date="2026-12-04",
+    modified="2026-12-04",
+    platform="Google Ads",
+    title="Google is temporarily removing Shopping ads in Italy from December 16, 2026",
+    seo_title="Google Shopping Ads Removed in Italy from December 16, 2026: What Advertisers Need to Know",
+    description="By the morning of December 16, 2026, Google will temporarily remove Merchant Shopping ads, CSS Shopping ads and local inventory ads in Italy, in response to an application for an interim injunction. Free listings stay, and Google is working on an updated Shopping ad experience for the EEA in January 2027.",
+    image=None,
+    takeaways=[
+      "By the morning of December 16, 2026 (Italy time), Google will temporarily remove Merchant Shopping ads, CSS Shopping ads and local inventory ads in Italy.",
+      "The removal covers Google Search, Google Images and Google Lens, in response to an application for an interim injunction on Shopping ads.",
+      "Free listings on Google Search and Shopping ads in all other markets are not affected.",
+      "Google is working towards an updated Shopping ad experience across the EEA, including Italy, in January 2027.",
+    ],
+    body="""
+<p>Google has told advertisers that it will <strong>temporarily remove Shopping ads in Italy</strong>, nine days before Christmas. Google's help page “About Shopping ads” now states: <em>“In response to an application for an interim injunction on Shopping ads, by the morning of Wednesday, 16 December 2026 (local time Italy), we are temporarily removing Merchant Shopping ads, Comparison Shopping Service (CSS) Shopping ads, and Local Inventory Ads across Google Search, Google Image Search, and Google Lens in Italy.”</em> Google also emailed advertisers running Shopping ads in Italy on December 3, 2026.</p>
+
+<h2>What is removed, and where</h2>
+<div class="tbl"><table>
+  <thead><tr><th>In Italy, from December 16, 2026</th><th>Status</th></tr></thead>
+  <tbody>
+    <tr><td>Merchant Shopping ads</td><td>Temporarily removed</td></tr>
+    <tr><td>Comparison Shopping Service (CSS) Shopping ads</td><td>Temporarily removed</td></tr>
+    <tr><td>Local inventory ads</td><td>Temporarily removed</td></tr>
+    <tr><td>Free listings on Google Search</td><td>Not affected</td></tr>
+    <tr><td>Shopping ads in all other European and global markets</td><td>Running as normal</td></tr>
+  </tbody>
+</table></div>
+<p>The removal applies on <strong>Google Search, Google Image Search and Google Lens</strong> in Italy.</p>
+
+<h2>Why</h2>
+<p>Google cites <strong>an application for an interim injunction on Shopping ads</strong>: a request for a temporary court measure. Google has not named who filed the application.</p>
+
+<h2>What Google recommends</h2>
+<p>In its email to advertisers, Google said its priority is helping businesses reach peak seasonal demand in Italy through other formats, including Search text ads, YouTube Shopping and display ads. Google's recommendations:</p>
+<ul>
+  <li><strong>Budgets:</strong> review performance and budgets, and consider moving spend to other formats or campaigns such as Search, YouTube, Display or app campaigns.</li>
+  <li><strong>Bidding:</strong> use demand-led budgets and flexible ROAS targets. Advertisers using manual bidding should review and adjust their bids.</li>
+  <li><strong>Product feeds:</strong> keep Google Merchant Center feeds up to date, since they power free listings and feed-based YouTube and Display campaigns.</li>
+</ul>
+
+<h2>What's next: January 2027</h2>
+<p>Google says it is <em>“actively working towards introducing an updated Shopping ad experience across the European Economic Area, including in Italy, in January 2027.”</em> Google has not shared details of the new experience yet.</p>
+""",
+    faq=[
+      ("When will Google remove Shopping ads in Italy?",
+       "By the morning of Wednesday, December 16, 2026, local time in Italy. Google describes the removal as temporary."),
+      ("Which ads are affected?",
+       "Merchant Shopping ads, Comparison Shopping Service (CSS) Shopping ads and local inventory ads, on Google Search, Google Image Search and Google Lens in Italy."),
+      ("Are free listings affected?",
+       "No. Google says free listings on Google Search remain unaffected."),
+      ("Why is Google removing Shopping ads in Italy?",
+       "Google cites an application for an interim injunction on Shopping ads. It has not named who filed it."),
+      ("When will Shopping ads come back in Italy?",
+       "Google says it is working towards an updated Shopping ad experience across the EEA, including Italy, in January 2027."),
+    ],
+    sources=[
+      ("Google Ads Help: About Shopping ads", "https://support.google.com/google-ads/answer/2454022?hl=en-GB"),
+      ("Search Engine Roundtable: Google Shopping Ads being removed from Italy on Dec. 16", "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html"),
+      ("Search Engine Land: Google to temporarily remove Shopping ads in Italy (December 3, 2026)", "https://searchengineland.com/google-to-temporarily-remove-shopping-ads-in-italy-503673"),
+    ],
+  ),
+  dict(
     slug="google-analytics-eea-ip-addresses-google-ads-2027",
     date="2026-12-04",
     modified="2026-12-04",
