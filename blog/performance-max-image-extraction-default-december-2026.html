@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PMax Image Extraction On by Default from December 4, 2026: What Changed &amp; How to Opt Out | Zenshin Digital</title>
+  <meta name="description" content="Since December 4, 2026, image extraction is on by default for new Performance Max campaigns, even when dynamic images are off at account level. Existing campaigns keep their settings. Here&#x27;s what changed and how to opt out." />
+  <link rel="canonical" href="https://zenshindigital.com/blog/performance-max-image-extraction-default-december-2026.html" />
+  <meta property="og:title" content="PMax Image Extraction On by Default from December 4, 2026: What Changed &amp; How to Opt Out | Zenshin Digital" />
+  <meta property="og:description" content="Since December 4, 2026, image extraction is on by default for new Performance Max campaigns, even when dynamic images are off at account level. Existing campaigns keep their settings. Here&#x27;s what changed and how to opt out." />
+  <meta property="og:url" content="https://zenshindigital.com/blog/performance-max-image-extraction-default-december-2026.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://zenshindigital.com/blog/og/performance-max-image-extraction-default-december-2026.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://zenshindigital.com/blog/og/performance-max-image-extraction-default-december-2026.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/blog/blog.css?v=130b3516" />
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/zenshin-icon-dark-bg.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "New Performance Max campaigns now use images from your website by default", "description": "Since December 4, 2026, image extraction is on by default for new Performance Max campaigns, even when dynamic images are off at account level. Existing campaigns keep their settings. Here's what changed and how to opt out.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "image": ["https://zenshindigital.com/blog/og/performance-max-image-extraction-default-december-2026.png"], "mainEntityOfPage": "https://zenshindigital.com/blog/performance-max-image-extraction-default-december-2026.html", "author": {"@type": "Person", "name": "Xabier Urrutia", "url": "https://zenshindigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Zenshin Digital", "url": "https://zenshindigital.com"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is image extraction on by default in Performance Max?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for Performance Max campaigns created from December 4, 2026. Existing campaigns keep their current settings."}}, {"@type": "Question", "name": "Does the account-level Dynamic images setting still apply?", "acceptedAnswer": {"@type": "Answer", "text": "Not for new campaigns: Google says the new campaign-level default applies even when Dynamic Image Extensions are disabled at account level. Existing campaigns without a campaign-level setting still follow the account-level setting."}}, {"@type": "Question", "name": "How do I turn off image extraction for a new PMax campaign?", "acceptedAnswer": {"@type": "Answer", "text": "Turn it off at campaign level. In the API, set GENERATE_IMAGE_EXTRACTION to OPTED_OUT in the campaign's asset_automation_settings."}}]}</script>
+</head>
+<body class="light">
+<header class="bnav"><div class="bwrap bnav-in">
+  <a href="/" class="logo"><img class="logo-i" src="/assets/brand/zenshin-icon.svg" alt="" width="32" height="32">Zenshin Digital</a>
+  <nav><a href="/blog/">Blog</a><a href="/#about">About</a><a href="mailto:hello@zenshindigital.com?subject=Strategy%20call" class="btn">Book a Call</a></nav>
+</div></header>
+
+<main class="bwrap art">
+  <a class="back" href="/blog/">← All articles</a>
+  <div class="meta"><span class="tag">Google Ads</span><time datetime="2026-12-07">December 7, 2026</time><span></span><span>By Xabier Urrutia</span></div>
+  <h1>New Performance Max campaigns now use images from your website by default</h1>
+  <p class="lede">Since December 4, 2026, image extraction is on by default for new Performance Max campaigns, even when dynamic images are off at account level. Existing campaigns keep their settings. Here&#x27;s what changed and how to opt out.</p>
+  <div class="takeaways"><h2>Key facts</h2><ul><li>Since December 4, 2026, image extraction is on by default for newly created Performance Max campaigns.</li><li>The new default applies even when Dynamic Image Extensions are disabled at account level.</li><li>Existing Performance Max campaigns keep their current settings.</li><li>Advertisers can opt out at campaign level.</li></ul></div>
+  
+  <div class="content">
+    
+<p>Google announced on the Google Ads Developer Blog on <strong>October 21, 2026</strong> a change to image extraction in Performance Max. Starting <strong>December 4, 2026</strong>, image extraction is enabled by default for <strong>newly created Performance Max campaigns</strong>, in the Google Ads API, the Google Ads UI and Google Ads Editor.</p>
+
+<h2>What changed</h2>
+<ul>
+  <li><strong>New default:</strong> image extraction, which lets Google use images from your website in your ads, is opted in by default for new Performance Max campaigns.</li>
+  <li><strong>Account-level setting no longer decides:</strong> according to Google, the new campaign-level default applies even when Dynamic Image Extensions are disabled at account level. Before, campaigns without their own setting inherited the account-level setting.</li>
+  <li><strong>Reach:</strong> Google says extracted images can expand reach across Search, YouTube, Display, Discover, Gmail and Maps.</li>
+</ul>
+
+<h2>What stays the same</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Campaign</th><th>Image extraction</th></tr></thead>
+  <tbody>
+    <tr><td>New Performance Max campaigns (from Dec 4, 2026)</td><td>On by default, at campaign level</td></tr>
+    <tr><td>Existing Performance Max campaigns</td><td>Keep their current configuration</td></tr>
+    <tr><td>Existing campaigns with no campaign-level setting</td><td>Still follow the account-level setting</td></tr>
+  </tbody>
+</table></div>
+<p>The account-level setting is found under Campaigns → Assets → More → Account-level automated assets → Advanced settings → Dynamic images.</p>
+
+<h2>How to opt out</h2>
+<ul>
+  <li><strong>In the Google Ads UI or Editor:</strong> turn image extraction off in the campaign's asset automation settings when you create each new Performance Max campaign.</li>
+  <li><strong>In the Google Ads API:</strong> set <code>GENERATE_IMAGE_EXTRACTION</code> to <code>OPTED_OUT</code> in the campaign's <code>asset_automation_settings</code>. Because this field is a list, an update replaces the whole list, so include your other settings, such as <code>TEXT_ASSET_AUTOMATION</code>, to avoid clearing them.</li>
+  <li><strong>To audit:</strong> query <code>asset_automation_settings</code> on the campaign resource with GAQL, filtered to Performance Max.</li>
+</ul>
+
+    <h2>FAQ</h2><div class="faq"><details><summary>Is image extraction on by default in Performance Max?</summary><p>Yes, for Performance Max campaigns created from December 4, 2026. Existing campaigns keep their current settings.</p></details><details><summary>Does the account-level Dynamic images setting still apply?</summary><p>Not for new campaigns: Google says the new campaign-level default applies even when Dynamic Image Extensions are disabled at account level. Existing campaigns without a campaign-level setting still follow the account-level setting.</p></details><details><summary>How do I turn off image extraction for a new PMax campaign?</summary><p>Turn it off at campaign level. In the API, set GENERATE_IMAGE_EXTRACTION to OPTED_OUT in the campaign&#x27;s asset_automation_settings.</p></details></div>
+    <div class="sources"><h2>Sources</h2><ul><li><a href="https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in" rel="noopener" target="_blank">Google Ads Developer Blog: Upcoming changes to image extraction in Performance Max campaigns starting December 4, 2026 (October 21, 2026)</a></li></ul></div>
+  </div>
+  <a class="svc-link" href="/google-ads.html">Need help with Google Ads? See our Google Ads services →</a>
+  <aside class="author">
+  <img src="/assets/img/xabier-urrutia.jpg" alt="Xabier Urrutia" width="72" height="72">
+  <div><strong>Xabier Urrutia</strong>
+  <span>Performance marketing &amp; growth, with experience at Google, Meta, GroupM and Semrush. $100M+ in ad spend managed across Google, Meta, Amazon, LinkedIn, TikTok and more.</span></div>
+</aside>
+  <section class="bcta">
+  <h2>Need help with your paid media?</h2>
+  <p>Book a free 30-minute strategy call. We'll review your current setup and identify quick wins.</p>
+  <a class="btn" href="mailto:hello@zenshindigital.com?subject=Strategy%20call">Book a Free Strategy Call</a>
+</section>
+  <section class="more"><h2>More paid media news</h2><a class="more-item" href="/blog/microsoft-ads-rsa-headlines-as-sitelinks.html"><span class="tag">Microsoft Ads</span>Microsoft Ads can now show unused RSA headlines as sitelinks</a><a class="more-item" href="/blog/google-shopping-ads-italy-removed-december-16.html"><span class="tag">Google Ads</span>Google is temporarily removing Shopping ads in Italy from December 16, 2026</a><a class="more-item" href="/blog/google-analytics-eea-ip-addresses-google-ads-2027.html"><span class="tag">Google Ads</span>From February 1, 2027, Google Analytics will pass EEA, UK and Swiss visitor IPs to Google Ads</a></section>
+</main>
+<footer class="bfoot"><div class="bwrap">
+  <span>© 2026 Zenshin Digital</span>
+  <span><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy.html">Privacy Policy</a></span>
+</div></footer>
+</body></html>

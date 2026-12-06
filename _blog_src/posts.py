@@ -8,6 +8,61 @@
 
 POSTS = [
   dict(
+    slug="performance-max-image-extraction-default-december-2026",
+    date="2026-12-07",
+    modified="2026-12-07",
+    platform="Google Ads",
+    title="New Performance Max campaigns now use images from your website by default",
+    seo_title="PMax Image Extraction On by Default from December 4, 2026: What Changed & How to Opt Out",
+    description="Since December 4, 2026, image extraction is on by default for new Performance Max campaigns, even when dynamic images are off at account level. Existing campaigns keep their settings. Here's what changed and how to opt out.",
+    image=None,
+    takeaways=[
+      "Since December 4, 2026, image extraction is on by default for newly created Performance Max campaigns.",
+      "The new default applies even when Dynamic Image Extensions are disabled at account level.",
+      "Existing Performance Max campaigns keep their current settings.",
+      "Advertisers can opt out at campaign level.",
+    ],
+    body="""
+<p>Google announced on the Google Ads Developer Blog on <strong>October 21, 2026</strong> a change to image extraction in Performance Max. Starting <strong>December 4, 2026</strong>, image extraction is enabled by default for <strong>newly created Performance Max campaigns</strong>, in the Google Ads API, the Google Ads UI and Google Ads Editor.</p>
+
+<h2>What changed</h2>
+<ul>
+  <li><strong>New default:</strong> image extraction, which lets Google use images from your website in your ads, is opted in by default for new Performance Max campaigns.</li>
+  <li><strong>Account-level setting no longer decides:</strong> according to Google, the new campaign-level default applies even when Dynamic Image Extensions are disabled at account level. Before, campaigns without their own setting inherited the account-level setting.</li>
+  <li><strong>Reach:</strong> Google says extracted images can expand reach across Search, YouTube, Display, Discover, Gmail and Maps.</li>
+</ul>
+
+<h2>What stays the same</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Campaign</th><th>Image extraction</th></tr></thead>
+  <tbody>
+    <tr><td>New Performance Max campaigns (from Dec 4, 2026)</td><td>On by default, at campaign level</td></tr>
+    <tr><td>Existing Performance Max campaigns</td><td>Keep their current configuration</td></tr>
+    <tr><td>Existing campaigns with no campaign-level setting</td><td>Still follow the account-level setting</td></tr>
+  </tbody>
+</table></div>
+<p>The account-level setting is found under Campaigns → Assets → More → Account-level automated assets → Advanced settings → Dynamic images.</p>
+
+<h2>How to opt out</h2>
+<ul>
+  <li><strong>In the Google Ads UI or Editor:</strong> turn image extraction off in the campaign's asset automation settings when you create each new Performance Max campaign.</li>
+  <li><strong>In the Google Ads API:</strong> set <code>GENERATE_IMAGE_EXTRACTION</code> to <code>OPTED_OUT</code> in the campaign's <code>asset_automation_settings</code>. Because this field is a list, an update replaces the whole list, so include your other settings, such as <code>TEXT_ASSET_AUTOMATION</code>, to avoid clearing them.</li>
+  <li><strong>To audit:</strong> query <code>asset_automation_settings</code> on the campaign resource with GAQL, filtered to Performance Max.</li>
+</ul>
+""",
+    faq=[
+      ("Is image extraction on by default in Performance Max?",
+       "Yes, for Performance Max campaigns created from December 4, 2026. Existing campaigns keep their current settings."),
+      ("Does the account-level Dynamic images setting still apply?",
+       "Not for new campaigns: Google says the new campaign-level default applies even when Dynamic Image Extensions are disabled at account level. Existing campaigns without a campaign-level setting still follow the account-level setting."),
+      ("How do I turn off image extraction for a new PMax campaign?",
+       "Turn it off at campaign level. In the API, set GENERATE_IMAGE_EXTRACTION to OPTED_OUT in the campaign's asset_automation_settings."),
+    ],
+    sources=[
+      ("Google Ads Developer Blog: Upcoming changes to image extraction in Performance Max campaigns starting December 4, 2026 (October 21, 2026)", "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in"),
+    ],
+  ),
+  dict(
     slug="microsoft-ads-rsa-headlines-as-sitelinks",
     date="2026-12-07",
     modified="2026-12-07",
