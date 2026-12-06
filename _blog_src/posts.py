@@ -8,6 +8,65 @@
 
 POSTS = [
   dict(
+    slug="microsoft-ads-rsa-headlines-as-sitelinks",
+    date="2026-12-07",
+    modified="2026-12-07",
+    platform="Microsoft Ads",
+    title="Microsoft Ads can now show unused RSA headlines as sitelinks",
+    seo_title="Microsoft Ads: Unused RSA Headlines Can Now Serve as Sitelinks (Serving Placement Report)",
+    description="Microsoft Advertising may now use eligible responsive search ad headlines that aren't serving in the ad as sitelinks pointing to the ad's final URL. Pinned headlines are excluded, and a new Serving Placement breakdown shows headline vs sitelink results.",
+    image=None,
+    takeaways=[
+      "Microsoft Advertising may use eligible RSA headlines that aren't serving in the ad as sitelinks.",
+      "These sitelinks point to the ad's final URL.",
+      "Pinned headlines are excluded.",
+      "A new Serving Placement breakdown in the Asset Performance report separates headline and sitelink results.",
+    ],
+    body="""
+<p>Microsoft Advertising has updated its help page <strong>“About Responsive Search ads”</strong>: <em>“Responsive Search ad headlines can now serve as sitelinks.”</em> According to Microsoft, it <em>“may use eligible, advertiser-provided headlines that aren't serving in your Responsive Search ad as sitelink extensions, giving customers more ways to engage with your ad.”</em> PPC News Feed reported the change on December 3, 2026.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li><strong>Which headlines:</strong> eligible headlines you wrote for a responsive search ad (RSA) that aren't serving in the ad itself.</li>
+  <li><strong>Destination:</strong> the sitelinks point to the ad's final URL, as reported by PPC News Feed.</li>
+  <li><strong>Pinned headlines:</strong> Microsoft says pinned headlines won't be used.</li>
+</ul>
+
+<h2>How to see the results</h2>
+<p>Microsoft says: <em>“To view performance by placement, open the Asset Performance report and use the new Serving Placement breakdown to view headline and sitelink results.”</em></p>
+
+<h2>Similar to Google Ads</h2>
+<p>Google Ads introduced a similar feature for RSA headlines in February 2025, according to PPC News Feed.</p>
+
+<h2>What is not stated</h2>
+<ul>
+  <li>Whether advertisers can opt out.</li>
+  <li>Which markets the feature is available in.</li>
+  <li>How Microsoft decides which headlines are eligible.</li>
+</ul>
+
+<h2>What to check</h2>
+<ol>
+  <li>Review your RSA headlines: any headline that isn't pinned could appear on its own as a sitelink to the ad's final URL.</li>
+  <li>Check the new Serving Placement breakdown in the Asset Performance report to compare headline and sitelink results.</li>
+</ol>
+""",
+    faq=[
+      ("Can Microsoft Ads show RSA headlines as sitelinks?",
+       "Yes. Microsoft may use eligible headlines that aren't serving in your responsive search ad as sitelink extensions."),
+      ("Are pinned headlines used as sitelinks?",
+       "No. Microsoft says pinned headlines won't be used."),
+      ("Where do these sitelinks link to?",
+       "According to PPC News Feed, they point to the ad's final URL."),
+      ("How can I see sitelink results from RSA headlines?",
+       "Open the Asset Performance report and use the new Serving Placement breakdown to view headline and sitelink results."),
+    ],
+    sources=[
+      ("Microsoft Advertising Help: About Responsive Search ads", "https://help.ads.microsoft.com/#apex/ads/en/60037/0"),
+      ("PPC News Feed: Microsoft can now serve unused RSA headlines as sitelinks (December 3, 2026)", "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-can-now-serve-unused-rsa-headlines-as-sitelinks/"),
+    ],
+  ),
+  dict(
     slug="google-shopping-ads-italy-removed-december-16",
     date="2026-12-04",
     modified="2026-12-04",
