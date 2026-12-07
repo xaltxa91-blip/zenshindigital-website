@@ -7,7 +7,7 @@ CHANNELS = [
   dict(
     slug="google-ads",
     platform="Google Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Google Ads Management: Search, Performance Max, YouTube & AI Max",
     description="Google Ads management by Zenshin Digital: Search with AI Max, Performance Max, Shopping, Demand Gen and YouTube campaigns, set up and optimised by ex-Google specialists.",
     h1="Google Ads <em>Management</em>",
@@ -29,7 +29,7 @@ CHANNELS = [
   dict(
     slug="meta-ads",
     platform="Meta Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Meta Ads Management: Facebook & Instagram Ads, Advantage+",
     description="Meta Ads management by Zenshin Digital: Facebook, Instagram, Messenger and Threads campaigns with Advantage+, creative testing and Conversions API tracking, by ex-Meta specialists.",
     h1="Meta Ads <em>Management</em>",
@@ -51,7 +51,7 @@ CHANNELS = [
   dict(
     slug="amazon-ads",
     platform="Amazon Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Amazon Ads Management: Sponsored Products, Brands, Display & DSP",
     description="Amazon Ads management by Zenshin Digital: Sponsored Products, Sponsored Brands, Sponsored Display and Amazon DSP campaigns, built for profitable growth on Amazon and beyond.",
     h1="Amazon Ads <em>Management</em>",
@@ -73,7 +73,7 @@ CHANNELS = [
   dict(
     slug="linkedin-ads",
     platform="LinkedIn Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="LinkedIn Ads Management: B2B Lead Generation & Thought Leader Ads",
     description="LinkedIn Ads management by Zenshin Digital: Sponsored Content, Thought Leader Ads, Lead Gen Forms and Conversation Ads that reach decision-makers by job title, company and industry.",
     h1="LinkedIn Ads <em>Management</em>",
@@ -94,7 +94,7 @@ CHANNELS = [
   ),  dict(
     slug="tiktok-ads",
     platform="TikTok Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="TikTok Ads Management: Spark Ads, Smart+ & GMV Max",
     description="TikTok Ads management by Zenshin Digital: In-Feed and Spark Ads, Smart+ campaigns, GMV Max for TikTok Shop and lead generation, with Pixel and Events API tracking.",
     h1="TikTok Ads <em>Management</em>",
@@ -116,7 +116,7 @@ CHANNELS = [
   dict(
     slug="microsoft-ads",
     platform="Microsoft Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Microsoft Advertising Management: Bing Search, Copilot & Performance Max",
     description="Microsoft Advertising management by Zenshin Digital: Search ads on Bing and partner sites, ads in Microsoft Copilot, Shopping and Performance Max campaigns.",
     h1="Microsoft Ads <em>Management</em>",
@@ -138,7 +138,7 @@ CHANNELS = [
   dict(
     slug="reddit-ads",
     platform="Reddit Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Reddit Ads Management: Community, Interest & Keyword Targeting",
     description="Reddit Ads management by Zenshin Digital: promoted posts targeted by community, interest and keyword, lead generation and Dynamic Product Ads, with Reddit Pixel and Conversions API tracking.",
     h1="Reddit Ads <em>Management</em>",
@@ -160,7 +160,7 @@ CHANNELS = [
   dict(
     slug="pinterest-ads",
     platform="Pinterest Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Pinterest Ads Management: Shopping Ads & Performance+",
     description="Pinterest Ads management by Zenshin Digital: image, video and Shopping ads, Performance+ campaigns and catalog-based ads, with Pinterest Tag and Conversions API tracking.",
     h1="Pinterest Ads <em>Management</em>",
@@ -182,7 +182,7 @@ CHANNELS = [
   dict(
     slug="snapchat-ads",
     platform="Snapchat Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="Snapchat Ads Management: Sponsored Snaps, Dynamic Ads & AR Lenses",
     description="Snapchat Ads management by Zenshin Digital: Single Image and Video ads, Sponsored Snaps, Collection and Dynamic Product Ads and AR Lenses, with Snap Pixel and Conversions API tracking.",
     h1="Snapchat Ads <em>Management</em>",
@@ -204,14 +204,14 @@ CHANNELS = [
   dict(
     slug="chatgpt-ads",
     platform="ChatGPT Ads",
-    reviewed="2026-11-19",
+    reviewed="2026-12-07",
     seo_title="ChatGPT Ads Management: Advertising in ChatGPT",
     description="ChatGPT Ads management by Zenshin Digital: campaign setup in OpenAI's Ads Manager, CPM and CPC bidding, creative and conversion tracking with the OpenAI pixel and Conversions API.",
     h1="ChatGPT Ads <em>Management</em>",
     lede="One of the newest ad channels: reach people while they research and compare in ChatGPT, with ads kept separate from ChatGPT's answers.",
     manage=[
       ("Ads Manager Setup", "Account, budgets, bids and pacing in OpenAI's self-serve Ads Manager."),
-      ("Bidding", "CPM and CPC bidding, set up and tested for your goals."),
+      ("Bidding", "CPM and CPC bidding, including the automated Maximize results bid strategy, set up and tested for your goals."),
       ("Ad Creative", "Ad copy and images written for an AI-assistant environment."),
       ("Conversion Tracking", "Measurement with OpenAI's pixel and Conversions API, for purchases, leads and sign-ups."),
       ("Testing & Learning", "Structured tests to find out what works on a new channel before scaling."),
@@ -220,7 +220,7 @@ CHANNELS = [
     faq=[
       ("Do advertisers see people's ChatGPT conversations?", "No. OpenAI states that advertisers get no access to conversations or personal details, and receive aggregated performance insights only."),
       ("How are ChatGPT ads bought?", "Through OpenAI's self-serve Ads Manager, which OpenAI announced in May 2026 as a beta rolling out gradually, or through OpenAI's agency and technology partners."),
-      ("Which bidding options are available?", "OpenAI started with CPM bidding and added CPC in May 2026, and said it expects to add more bidding options over time."),
+      ("Which bidding options are available?", "OpenAI started with CPM bidding and added CPC in May 2026. It has since added Maximize results, a bid strategy that sets and adjusts bids automatically, alongside manual bidding."),
     ],
   ),
 ]
