@@ -7,6 +7,67 @@
 # also output as FAQPage structured data for Google.
 
 POSTS = [
+dict(
+    slug="chatgpt-ads-3-billion-run-rate-cyber-monday",
+    date="2026-12-07",
+    modified="2026-12-07",
+    platform="ChatGPT Ads",
+    title="ChatGPT Ads hits a $3B annualized run rate, based on Cyber Monday",
+    seo_title="ChatGPT Ads $3B Run Rate: What OpenAI's CFO Said (Dec 2026)",
+    description="OpenAI CFO Sarah Friar said ChatGPT Ads hit a $3 billion annualized run rate on Cyber Monday, less than a month after reaching $2 billion. The figure is one day of ad sales scaled to a year. Here is what it means for advertisers.",
+    image=None,
+    takeaways=[
+      "OpenAI CFO Sarah Friar said ChatGPT Ads hit a $3 billion annualized run rate, speaking at Axios' AI+ Summit in San Francisco on December 3, 2026.",
+      "The figure is based on a single day of ad sales, Cyber Monday, scaled to a full year. Friar said herself she didn't want to oversell it.",
+      "It came less than a month after the business reached a $2 billion run rate, and about three months after the $1 billion milestone announced in August.",
+      "OpenAI says more than 100,000 advertisers have run campaigns on ChatGPT, and ads are available in around 90 countries.",
+    ],
+    body="""
+<h2>What OpenAI announced</h2>
+<p>At Axios' AI+ Summit in San Francisco on December 3, 2026, OpenAI's chief financial officer Sarah Friar said the ChatGPT Ads business had reached a <b>$3 billion annualized run rate</b>.</p>
+<p>She qualified the number in the same answer. According to the quote reported by several outlets, Friar said the figure came from Cyber Monday: “it is taking a one day, so I don't wanna oversell it, but we annualized a three billion dollar run rate in less than a month from when we hit two billion.” She added that it will take a bit for that to become a steady run rate.</p>
+
+<h2>What a “run rate” means here</h2>
+<p>A run rate takes revenue from a short period and projects it over a full year. It is not revenue already earned. In this case the period is a single day, and Cyber Monday is one of the busiest retail advertising days of the year, so the figure is a peak, not an average.</p>
+<p>As a rough guide, a $3 billion yearly pace works out to about $8.2 million of ad revenue per day.</p>
+
+<h2>How fast ChatGPT Ads has grown</h2>
+<table class="tbl">
+<tr><th>Milestone</th><th>When</th><th>Source</th></tr>
+<tr><td>Ads launch in ChatGPT</td><td>February 2026</td><td>OpenAI</td></tr>
+<tr><td>$1B annualized run rate, “in less than 200 days after launch”</td><td>August 2026</td><td>OpenAI</td></tr>
+<tr><td>100,000+ advertisers have run campaigns; ads in 89 countries</td><td>October 21, 2026</td><td>OpenAI</td></tr>
+<tr><td>$2B annualized run rate</td><td>Less than a month before Cyber Monday</td><td>Sarah Friar, Axios AI+</td></tr>
+<tr><td>$3B annualized run rate (Cyber Monday, one day)</td><td>Announced December 3, 2026</td><td>Sarah Friar, Axios AI+</td></tr>
+</table>
+
+<h2>The advertiser numbers, read carefully</h2>
+<p>OpenAI's own wording is that over 100,000 advertisers <b>have run campaigns</b> on ChatGPT. That counts everyone who has ever launched a campaign, not how many advertise today or how much they spend. For comparison, The Information reported about 60,000 active advertisers in early October, citing New Street Research.</p>
+<p>On October 21 OpenAI expanded ChatGPT Ads to 26 new countries, for a total of 89. Reports after the Axios event put the count at 90.</p>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>ChatGPT is now a real ad channel.</b> Even as a one-day peak, the figure shows that advertisers spent heavily on ChatGPT during the biggest shopping period of the year.</li>
+<li><b>Treat the $3B as a peak.</b> The steady pace is lower. The Cyber Monday number tells you about demand during peak retail, not your average CPC or competition on a normal week.</li>
+<li><b>Test early and measure properly.</b> If you sell online, a small, well-tracked test is the sensible way to find out whether ChatGPT Ads works for your margins. Use the platform's reporting (including the new Reach and Frequency metrics) and compare it against your own conversion data.</li>
+<li><b>Expect more competition.</b> With more advertisers joining every month, early auction prices may not last.</li>
+</ul>
+""",
+    faq=[
+      ("How much revenue does ChatGPT Ads make?", "OpenAI CFO Sarah Friar said on December 3, 2026 that ChatGPT Ads hit a $3 billion annualized run rate. That number is Cyber Monday ad sales projected over a full year, not revenue already earned."),
+      ("Is the $3 billion figure a yearly revenue number?", "No. It is a run rate based on a single day, Cyber Monday. Friar said herself that it will take a bit for that to become a steady run rate."),
+      ("How many advertisers use ChatGPT Ads?", "OpenAI said on October 21, 2026 that more than 100,000 advertisers have run campaigns on ChatGPT. That includes everyone who has ever run a campaign, not only active advertisers."),
+      ("In how many countries are ChatGPT Ads available?", "OpenAI listed 89 countries after its October 21, 2026 expansion. Reports after the Axios AI+ Summit in December put the figure at 90."),
+      ("When did ChatGPT Ads launch?", "Ads launched in ChatGPT in February 2026. OpenAI said the business passed a $1 billion run rate in less than 200 days after launch."),
+    ],
+    sources=[
+      ("Search Engine Land: ChatGPT Ads hits $3 billion annualized revenue run rate", "https://searchengineland.com/chatgpt-ads-hits-3-billion-annualized-revenue-run-rate-503815"),
+      ("The Next Web: ChatGPT ads hit a $3bn run rate on Cyber Monday, OpenAI's CFO says", "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar"),
+      ("OpenAI: ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform", "https://openai.com/index/chatgpt-ads-expands-26-new-countries/"),
+      ("OpenAI: Expanding access to AI with ChatGPT Ads", "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/"),
+      ("AdExchanger: ChatGPT Ads is expanding to new markets", "https://www.adexchanger.com/marketers/chatgpt-ads-is-expanding-to-new-markets-and-exploring-new-ad-formats"),
+    ],
+),
   dict(
     slug="performance-max-image-extraction-default-december-2026",
     date="2026-12-07",
