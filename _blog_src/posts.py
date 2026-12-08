@@ -8,6 +8,78 @@
 
 POSTS = [
 dict(
+    slug="google-ads-exact-phrase-match-ai-overviews-ai-mode",
+    date="2026-12-08",
+    modified="2026-12-08",
+    platform="Google Ads",
+    title="Exact and phrase match can now show ads inside Google's AI answers",
+    seo_title="Exact & Phrase Match Now Eligible in AI Overviews and AI Mode (Google Ads)",
+    description="Google's help page now says exact and phrase match keywords on Search are eligible to serve ads inside AI Overviews and AI Mode when a query expresses direct commercial intent. Before, these placements needed broad match or keywordless targeting.",
+    image=None,
+    takeaways=[
+      "Google updated its help page on ads in AI-powered experiences on October 28, 2026: exact and phrase match keywords on Search are now eligible for ads inside AI Overviews and AI Mode.",
+      "The condition: the query must express direct commercial intent, such as “pool vacuum cleaners”. Exact and phrase match aren't eligible for contextual matching on broader exploratory questions.",
+      "Before, ads inside AI Overviews required broad match keywords or keywordless targeting (Performance Max, AI Max for Search or Dynamic Search Ads).",
+      "Google confirmed to Search Engine Roundtable on December 4 that the change is live. Negative keywords, asset pinning and brand exclusions still apply.",
+    ],
+    body="""
+<h2>What changed</h2>
+<p>Google's help page <b>“About ads in AI-powered experiences in Google Search”</b> now says: “Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.” The ads can show in both <b>AI Overviews and AI Mode</b>.</p>
+<p>Google rewrote the page on October 28, 2026, the same day it expanded ads in AI Mode to more countries. The announcement linked to the page but didn't mention the match type change. It became widely known after an advertiser spotted it on December 3, and Google confirmed to Search Engine Roundtable on December 4 that the change is live.</p>
+
+<h2>Direct intent vs. exploratory questions</h2>
+<p>Google describes two ways ads are matched in AI Overviews and AI Mode:</p>
+<ul>
+<li><b>Direct matching:</b> when the search itself shows commercial intent, Google matches ads directly to that query. Exact and phrase match are now eligible here.</li>
+<li><b>Contextual matching:</b> for longer, exploratory questions, ads are matched to both the query and the AI response. Exact and phrase match are not eligible here.</li>
+</ul>
+<table class="tbl">
+<tr><th>Search</th><th>Type</th><th>Exact &amp; phrase match</th><th>Broad match, AI Max, PMax</th></tr>
+<tr><td>“pool vacuum cleaners”</td><td>Direct commercial intent</td><td>Eligible</td><td>Eligible</td></tr>
+<tr><td>“why is my pool green and how do I clean it?”</td><td>Exploratory question (contextual matching)</td><td>Not eligible</td><td>Eligible</td></tr>
+</table>
+
+<h2>What it was before</h2>
+<p>Previously, ads inside AI Overviews required broad match keywords for Search, or keywordless targeting through Performance Max, AI Max for Search or Dynamic Search Ads. Exact and phrase match were excluded, which pushed advertisers who wanted these placements towards broad match and AI Max.</p>
+
+<h2>What stays the same</h2>
+<ul>
+<li>No new campaign or budget is needed. Existing Search, Shopping and Performance Max campaigns can serve there.</li>
+<li>Negative keywords, asset pinning and brand exclusions still apply.</li>
+<li>You can't target AI Overviews or AI Mode on their own, or opt out of them while staying on the rest of Search.</li>
+<li>Performance from these placements is included in your standard reports and can't be separated out.</li>
+</ul>
+
+<h2>Where ads in AI Overviews and AI Mode run</h2>
+<p>Ads inside AI Overviews and AI Mode run in English in the US, Australia, Canada, India, Indonesia (AI Overviews only), Kenya, Malaysia, New Zealand, Nigeria, Pakistan (text ads only), the Philippines and Singapore. Ads above or below AI Overviews appear in over 200 countries.</p>
+
+<h2>What is not clear yet</h2>
+<ul>
+<li>Google doesn't define “direct commercial intent” beyond the pool example.</li>
+<li>There are no figures on how often exact and phrase match keywords win these placements.</li>
+</ul>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Keyword control reaches AI answers.</b> Tightly controlled exact and phrase match campaigns can now appear inside AI Overviews and AI Mode for clearly commercial searches, without switching to broad match.</li>
+<li><b>Broad match and AI Max still own exploratory questions.</b> If you want to show up on longer, research-style questions, you still need broad match, AI Max or Performance Max.</li>
+<li><b>Check your search terms.</b> You can't isolate AI placement data, so watch search terms and conversion rates after this change. For more context on match types in AI Max, see our article on <a href="google-ai-max-search-term-matchtype.html">the new {search_term_matchtype} parameter</a>, which shows when an “exact” click was really an AI Max expansion.</li>
+</ul>
+""",
+    faq=[
+      ("Can exact match keywords show ads in AI Overviews?", "Yes. Google's help page says exact and phrase match keywords on Search are eligible to serve ads in AI Overviews and AI Mode when a user's query expresses direct commercial intent."),
+      ("What is direct commercial intent?", "Google's example is a search like “pool vacuum cleaners”, where the query itself shows buying intent. Google doesn't give a fuller definition."),
+      ("Can exact match show on long, exploratory questions in AI Mode?", "No. Exact and phrase match aren't eligible for contextual matching on broader exploratory questions such as “why is my pool green and how do I clean it?”. Broad match, AI Max and Performance Max are."),
+      ("Do I need a new campaign for ads in AI Overviews?", "No. Existing Search, Shopping and Performance Max campaigns can serve there. Negative keywords, asset pinning and brand exclusions still apply."),
+      ("When did this change?", "Google updated the help page on October 28, 2026 and confirmed to Search Engine Roundtable on December 4, 2026 that the change is live."),
+    ],
+    sources=[
+      ("Google Ads Help: About ads in AI-powered experiences in Google Search", "https://support.google.com/google-ads/answer/18826097"),
+      ("Search Engine Roundtable: Google Ads exact & phrase match eligible for AI Overviews & AI Mode", "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"),
+      ("PPC Land: Google lets exact and phrase match ads into its AI answers", "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/"),
+    ],
+),
+dict(
     slug="google-gemini-app-ads-deepmind-job-listing",
     date="2026-12-08",
     modified="2026-12-08",
