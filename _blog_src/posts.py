@@ -8,6 +8,80 @@
 
 POSTS = [
 dict(
+    slug="google-gemini-app-ads-deepmind-job-listing",
+    date="2026-12-08",
+    modified="2026-12-08",
+    platform="Google Ads",
+    title="Ads in the Gemini app? A Google DeepMind job listing points to yes",
+    seo_title="Gemini App Ads: What Google's DeepMind Job Listing Reveals (Dec 2026)",
+    description="A Google DeepMind job listing seeks a director of engineering to “bring advertising to the Gemini app”, covering intent detection, auction integration and generative creative. Google hasn't confirmed a launch. Here is what is known and what it means for advertisers.",
+    image=None,
+    takeaways=[
+      "A Google DeepMind job listing for a director of engineering says the role will set a multi-year strategy to “bring advertising to the Gemini app”.",
+      "The listing covers intent detection across multi-turn conversations, retrieval, auction integration, generative creative rendering and low-latency serving.",
+      "After The Bureau of Investigative Journalism contacted Google on December 1, the job title changed from “GeminiApp Ads” to “GeminiApp Monetization”. The description stayed the same.",
+      "Not confirmed: Google has announced no launch date, ad formats or markets, and declined to comment directly. Gemini Apps chats are not used to show ads by default today.",
+    ],
+    body="""
+<h2>What the job listing says</h2>
+<p>Google DeepMind posted a listing in late November 2026 for a <b>Director, Engineering</b> to build advertising into the standalone Gemini app. The person hired would set and execute a multi-year technical strategy to “bring advertising to the Gemini app”.</p>
+<p>According to reports on the listing, the role covers:</p>
+<ul>
+<li><b>Intent detection:</b> models that identify commercial intent across multi-turn conversations, so the context of a chat helps decide which ads are relevant.</li>
+<li><b>Retrieval, ranking and relevance modelling</b> to pick the right ads.</li>
+<li><b>Auction integration</b> and low-latency ad serving.</li>
+<li><b>Generative creative rendering</b>, meaning ad creative produced or adapted by AI.</li>
+<li><b>Advertiser measurement.</b></li>
+<li>Safety, policy compliance, transparency and privacy built into the ads pipeline, so sponsored content stays clearly separate from Gemini's own answers.</li>
+</ul>
+<p>The role is based in Mountain View, asks for 15 years of software engineering experience and lists a pay range of $307,000 to $427,000.</p>
+
+<h2>The title change</h2>
+<p>The Bureau of Investigative Journalism (TBIJ) reported the listing on December 1, 2026. After it contacted Google, the job title changed from “Director, Engineering, GeminiApp Ads” to “Director, Engineering, GeminiApp Monetization”. The description itself was not changed. Google declined to comment directly and pointed to earlier remarks from its executives.</p>
+
+<h2>How Google's position has moved</h2>
+<table class="tbl">
+<tr><th>When</th><th>What Google said</th></tr>
+<tr><td>December 2025</td><td>Dan Taylor, VP of Global Ads, responding to an Adweek report: “There are no ads in the Gemini app, and there are no current plans to change that.”</td></tr>
+<tr><td>January 2026</td><td>Google DeepMind CEO Demis Hassabis, at Davos: no plans for ads in Gemini.</td></tr>
+<tr><td>April 2026</td><td>Chief Business Officer Philipp Schindler: Google is “open-minded about exploring the possibility of ads inside the Gemini app.” Nick Fox, SVP of Knowledge and Information, said he is “not ruling them out”.</td></tr>
+<tr><td>Late November 2026</td><td>DeepMind job listing to “bring advertising to the Gemini app”.</td></tr>
+</table>
+
+<h2>What is not confirmed</h2>
+<ul>
+<li>There are <b>no ads in the Gemini app today</b>. A job listing describes plans, not a live product.</li>
+<li>Google has not announced a launch date, ad formats, markets or how advertisers would buy them.</li>
+<li>Google's Gemini Apps Privacy Hub says Gemini Apps chats are not used to show ads by default.</li>
+<li>This is separate from ads in <b>AI Overviews and AI Mode</b> in Google Search, which already exist.</li>
+</ul>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Chat-based ads are becoming a real channel.</b> OpenAI says ChatGPT Ads reached a $3 billion annualized run rate on Cyber Monday. If Google follows in Gemini, conversational ads move from one platform to two.</li>
+<li><b>Intent from conversations, not keywords.</b> The listing describes reading commercial intent across a whole conversation. That points to targeting closer to AI Max and broad match than to classic exact-match keywords.</li>
+<li><b>AI-generated creative.</b> “Generative creative rendering” suggests ads may be assembled from your assets, as in Performance Max and AI Max. Good product data, images and landing pages will matter.</li>
+<li><b>No action needed yet.</b> Nothing can be bought today. The useful step now is testing conversational ads where they exist (ChatGPT Ads, ads in AI Mode) and keeping your feeds and assets in good shape.</li>
+</ul>
+<p>We will update this page if Google confirms ads in the Gemini app.</p>
+""",
+    faq=[
+      ("Are there ads in the Gemini app?", "Not today. A Google DeepMind job listing describes plans to bring advertising to the Gemini app, but Google has not announced a launch."),
+      ("What does the Gemini ads job listing say?", "It seeks a director of engineering to set a multi-year strategy to “bring advertising to the Gemini app”, covering intent detection across conversations, retrieval, auction integration, generative creative rendering and low-latency serving."),
+      ("Did Google change the job listing?", "Yes. After The Bureau of Investigative Journalism contacted Google on December 1, 2026, the title changed from “GeminiApp Ads” to “GeminiApp Monetization”. The description stayed the same."),
+      ("Didn't Google say there would be no ads in Gemini?", "In December 2025 Google said there were “no current plans” for ads in the Gemini app, and Demis Hassabis repeated that in January 2026. In April 2026 Google said it was “open-minded” about exploring ads in the app."),
+      ("Are Gemini chats used for ad targeting?", "Google's Gemini Apps Privacy Hub says Gemini Apps chats are not used to show ads by default. The job listing describes using conversation context for future ads, but nothing is live."),
+    ],
+    sources=[
+      ("PPC Land: Google hires to bring ads into the Gemini app", "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"),
+      ("Android Authority: Google Gemini job listing details plans for ads based on your chats", "https://www.androidauthority.com/google-job-listing-gemini-app-ads-3743703/"),
+      ("OfficeChai: A Google DeepMind job posting suggests that ads could be coming to Gemini", "https://officechai.com/ai/gemini-ads-job-posting/"),
+      ("Search Engine Roundtable: Google says ads are not coming to the Gemini app (Dec 2025)", "https://www.seroundtable.com/google-ads-gemini-app-40570.html"),
+      ("9to5Google: Google DeepMind CEO reiterates 'no plans' for Gemini ads (Jan 2026)", "https://9to5google.com/2026/01/21/google-reiterates-gemini-wont-have-ads/"),
+      ("Search Engine Land: Google leaves door open to ads in Gemini", "https://searchengineland.com/google-leaves-door-open-to-ads-in-gemini-471504"),
+    ],
+),
+dict(
     slug="chatgpt-ads-3-billion-run-rate-cyber-monday",
     date="2026-12-07",
     modified="2026-12-07",
