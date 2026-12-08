@@ -12,7 +12,7 @@ dict(
     date="2026-12-08",
     modified="2026-12-08",
     platform="Google Ads",
-    title="Ads in the Gemini app? A Google DeepMind job listing points to yes",
+    title="Google is hiring to bring ads to the Gemini app",
     seo_title="Gemini App Ads: What Google's DeepMind Job Listing Reveals (Dec 2026)",
     description="A Google DeepMind job listing seeks a director of engineering to “bring advertising to the Gemini app”, covering intent detection, auction integration and generative creative. Google hasn't confirmed a launch. Here is what is known and what it means for advertisers.",
     image=None,
