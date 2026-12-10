@@ -8,6 +8,83 @@
 
 POSTS = [
 dict(
+    slug="chatgpt-ads-sponsored-business-agent-start-chat",
+    date="2026-12-10",
+    modified="2026-12-10",
+    platform="ChatGPT Ads",
+    title="ChatGPT ads can now open a chat with your brand's AI agent",
+    seo_title="ChatGPT Ads Sponsored Business Agents: “Start chat” Setup Guide (Dec 2026)",
+    description="OpenAI's new help guide explains how to build a Sponsored Business Agent in Ads Manager and add a “Start chat” button to ChatGPT ads. Conversion optimization campaigns only, rolling out to eligible advertisers over the coming weeks. Advertisers get aggregated insights, not transcripts.",
+    image=None,
+    takeaways=[
+      "A Sponsored Business Agent lets people start a chat from an eligible ad in ChatGPT, ask about your products or services, compare options or follow a link to your website.",
+      "You build the agent in Ads Manager (Business agent > Agent builder), then turn on “Enable agent chats” in a campaign with the Conversion optimization objective.",
+      "The ad shows two buttons: “Start chat” and “Visit site”. There is no separate charge for agent chats or messages.",
+      "Advertisers don't receive individual chats or transcripts. Where available, the Insights tab shows patterns such as frequently asked questions.",
+      "The feature is rolling out to eligible advertisers over the coming weeks, and access isn't guaranteed.",
+    ],
+    body="""
+<h2>What's new</h2>
+<p>OpenAI first announced Sponsored Agents in September 2026 as a test with select advertisers in the United States. Its help guide <b>“Setting up a Sponsored Business Agent in Ads Manager”</b>, revised in December, now explains how advertisers can build the agent themselves in Ads Manager and add it to their campaigns. According to OpenAI, Sponsored Business Agents are rolling out to eligible advertisers in Ads Manager over the coming weeks.</p>
+<p>A Sponsored Business Agent lets people start a chat from an eligible ad in ChatGPT. They can ask about your products or services, compare options or follow a link to your website. OpenAI says ads do not influence ChatGPT's answers, and the sponsored conversation is clearly labeled and separate from ChatGPT's own answers.</p>
+
+<h2>How to set it up</h2>
+<ol>
+<li><b>Open Agent builder.</b> When your ad account has access, go to Business agent &gt; Agent builder in the Ads Manager sidebar.</li>
+<li><b>Draft the agent.</b> You can ask the ChatGPT Ads Manager plugin to draft Business info and Guidelines from your website, for example: “Help me create a Sponsored Business Agent for [website URL].” Review the drafts and paste them into their fields, or select “Continue manually”.</li>
+<li><b>Business info:</b> describe your offerings, audience and availability, and link to product pages, your privacy policy and support.</li>
+<li><b>Guidelines:</b> set the agent's tone, when it should ask questions and what to do when it can't answer. Keep private business information, customer data, passwords and payment details out of both fields.</li>
+<li><b>Product feed (optional):</b> for catalog recommendations, select an available product feed and confirm it's indexed.</li>
+<li><b>Branding:</b> set the agent name, header color, a one-sentence tagline and optional conversation starters.</li>
+<li><b>Test, then publish.</b> Use Preview or “Test in ChatGPT”. Check that recommendations are real options, policy answers and links are correct, and nothing unannounced is presented as confirmed.</li>
+<li><b>Add it to a campaign.</b> Choose a campaign with the <b>Conversion optimization</b> objective, turn on <b>“Enable agent chats”</b> and select your published agent. Publishing the agent alone does not start ad delivery.</li>
+</ol>
+
+<h2>What users see</h2>
+<p>The ad shows two buttons side by side: <b>“Start chat”</b> to ask a question, and <b>“Visit site”</b> to go to your website. The chat is an extra option, not a replacement for the website link.</p>
+
+<h2>Data, insights and billing</h2>
+<table class="tbl">
+<tr><th>Topic</th><th>What OpenAI says</th></tr>
+<tr><td>Metrics</td><td>Impressions and clicks are visible in Ads Manager.</td></tr>
+<tr><td>Transcripts</td><td>Advertisers don't receive individual chats or transcripts.</td></tr>
+<tr><td>Insights</td><td>Where available, the Insights tab shows patterns such as frequently asked questions. After more than 25 conversations, an insights agent can help explore them.</td></tr>
+<tr><td>Billing</td><td>No separate charge for agent chats or individual messages. Your campaign billing settings apply.</td></tr>
+<tr><td>Campaigns</td><td>Only the Conversion optimization objective is eligible.</td></tr>
+</table>
+
+<h2>Limitations</h2>
+<ul>
+<li>You can't bring your own agent or connect your own plugin to a sponsored agent.</li>
+<li>Business Hub and Ads Manager settings don't sync yet, so business info and guidelines must be recreated in Agent builder.</li>
+<li>Access isn't guaranteed during the rollout. Ads Manager support can confirm whether your account has it.</li>
+<li>The guide lists no markets.</li>
+</ul>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>The agent speaks for your brand.</b> Every answer it gives is your brand talking. Test it hard on prices, policies, stock and edge cases before publishing.</li>
+<li><b>Your website content matters more.</b> The agent is drafted from your website and product feed, so outdated pages or feeds lead to wrong answers.</li>
+<li><b>Measure on conversions.</b> You won't see the chats themselves, so judge the feature on conversion results in a Conversion optimization campaign, plus the aggregated insights.</li>
+<li><b>Use insights as research.</b> Frequently asked questions from the Insights tab can feed your ad copy, landing pages and FAQs.</li>
+</ul>
+<p>For more on ChatGPT Ads, see our articles on <a href="chatgpt-ads-3-billion-run-rate-cyber-monday.html">the $3B run rate</a> and <a href="chatgpt-ads-reach-frequency-metrics.html">Reach and Frequency metrics</a>.</p>
+""",
+    faq=[
+      ("What is a Sponsored Business Agent in ChatGPT Ads?", "It is an AI agent you build in Ads Manager. People can start a chat with it from an eligible ad in ChatGPT to ask about your products or services, compare options or go to your website."),
+      ("How do I add a Start chat button to ChatGPT ads?", "Build and publish an agent in Ads Manager (Business agent > Agent builder), then turn on “Enable agent chats” in a campaign with the Conversion optimization objective and select your agent."),
+      ("Can advertisers read the chat transcripts?", "No. Advertisers don't receive individual chats or transcripts. Where available, the Insights tab shows patterns such as frequently asked questions."),
+      ("Do agent chats cost extra?", "No. OpenAI says there is no separate charge for agent chats or individual messages. Your campaign billing settings apply."),
+      ("Can I use my own AI agent?", "No. You can't bring your own agent or connect your own plugin. The agent is built in Ads Manager's Agent builder."),
+      ("Is it available to all advertisers?", "Not yet. Sponsored Business Agents are rolling out to eligible advertisers over the coming weeks, and access isn't guaranteed."),
+    ],
+    sources=[
+      ("OpenAI Help Center: Setting up a Sponsored Business Agent in Ads Manager", "https://help.openai.com/en/articles/20001651-setting-up-a-sponsored-business-agent-in-ads-manager"),
+      ("OpenAI: Reimagining advertising with AI (Sponsored Agents announcement)", "https://openai.com/index/reimagining-advertising-with-ai/"),
+      ("PPC Land: ChatGPT ads get a Start chat button, but advertisers don't see the chats", "https://ppc.land/chatgpt-ads-get-a-start-chat-button-but-advertisers-dont-see-the-chats/"),
+    ],
+),
+dict(
     slug="google-ads-exact-phrase-match-ai-overviews-ai-mode",
     date="2026-12-08",
     modified="2026-12-08",
