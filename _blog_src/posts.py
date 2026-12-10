@@ -15,7 +15,9 @@ dict(
     title="ChatGPT ads can now open a chat with your brand's AI agent",
     seo_title="ChatGPT Ads Sponsored Business Agents: “Start chat” Setup Guide (Dec 2026)",
     description="OpenAI's new help guide explains how to build a Sponsored Business Agent in Ads Manager and add a “Start chat” button to ChatGPT ads. Conversion optimization campaigns only, rolling out to eligible advertisers over the coming weeks. Advertisers get aggregated insights, not transcripts.",
-    image=None,
+    image="chatgpt-ads-enable-agent-chats.png",
+    shot_label="ChatGPT Ads Manager",
+    caption="ChatGPT Ads Manager: the new “Enable agent chats” setting in campaign settings",
     takeaways=[
       "A Sponsored Business Agent lets people start a chat from an eligible ad in ChatGPT, ask about your products or services, compare options or follow a link to your website.",
       "You build the agent in Ads Manager (Business agent > Agent builder), then turn on “Enable agent chats” in a campaign with the Conversion optimization objective.",
@@ -49,7 +51,7 @@ dict(
 <tr><td>Metrics</td><td>Impressions and clicks are visible in Ads Manager.</td></tr>
 <tr><td>Transcripts</td><td>Advertisers don't receive individual chats or transcripts.</td></tr>
 <tr><td>Insights</td><td>Where available, the Insights tab shows patterns such as frequently asked questions. After more than 25 conversations, an insights agent can help explore them.</td></tr>
-<tr><td>Billing</td><td>No separate charge for agent chats or individual messages. Your campaign billing settings apply.</td></tr>
+<tr><td>Billing</td><td>No separate charge for agent chats or individual messages. The campaign setting says agent chats use the same campaign budget as your website ads.</td></tr>
 <tr><td>Campaigns</td><td>Only the Conversion optimization objective is eligible.</td></tr>
 </table>
 
