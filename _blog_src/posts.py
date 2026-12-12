@@ -8,6 +8,73 @@
 
 POSTS = [
 dict(
+    slug="microsoft-ads-copilot-audience-generation-available",
+    date="2026-12-13",
+    modified="2026-12-13",
+    platform="Microsoft Ads",
+    title="Microsoft Ads: Copilot now builds audiences from a plain-language description",
+    seo_title="Microsoft Ads Copilot Audience Generation: Now Available in 6 Markets (Dec 2026)",
+    description="Microsoft Advertising's Copilot audience generation, which turns a plain-language customer description into Audience ads targeting, is now reported live in the UK, Ireland, Australia, Canada, New Zealand and India. US pilot sign-ups are open until January.",
+    image=None,
+    takeaways=[
+      "Copilot audience generation lets advertisers describe their ideal customer in plain language and turns that into ready-to-use audience targeting.",
+      "It is reported live for all advertisers in the UK, Ireland, Australia, Canada, New Zealand and India. In the US, pilot sign-ups are open until January.",
+      "It works with Audience ads only for now. Add a landing page URL and Copilot suggests a starting prompt you can edit.",
+      "You can review and edit the generated targeting or switch to manual targeting at any time. It isn't available for restricted categories such as gambling, adult content, health and wellness, and pharmaceuticals.",
+    ],
+    body="""
+<h2>What's new</h2>
+<p>Microsoft Advertising's <b>Copilot audience generation</b> is now available to all advertisers in the UK, Ireland, Australia, Canada, New Zealand and India, according to PPC News Feed (December 11, 2026). In the US, pilot sign-ups are open until January. Microsoft hasn't published a blog post about the wider launch yet, so we'll update this article if more details come out.</p>
+<p>The feature turns a plain-language description of your ideal customer into audience targeting you can use straight away.</p>
+
+<h2>How it works</h2>
+<ol>
+<li><b>Describe your audience.</b> In an Audience campaign, describe your ideal customer in plain language, for example “small business owners in the UK looking for accounting software”.</li>
+<li><b>Or start from your landing page.</b> Add a landing page URL and Copilot suggests a starting prompt, which you can refine before you click Generate.</li>
+<li><b>Review the targeting.</b> Copilot generates the audience targeting. You can review and edit it, choose what to activate, or switch to manual targeting at any time. Using the Copilot audience is optional.</li>
+<li><b>Track results.</b> Reporting for the Copilot audience appears in the Audiences tab. API users can access existing Copilot audiences in the Audience library.</li>
+</ol>
+
+<h2>Availability and limits</h2>
+<table class="tbl">
+<tr><th>Topic</th><th>Details</th></tr>
+<tr><td>Live markets</td><td>UK, Ireland, Australia, Canada, New Zealand, India</td></tr>
+<tr><td>United States</td><td>Pilot sign-ups open until January</td></tr>
+<tr><td>Campaign types</td><td>Audience ads only for now; more types are planned</td></tr>
+<tr><td>Not available for</td><td>Restricted categories and sensitive verticals, including gambling, adult content, health and wellness, and pharmaceuticals</td></tr>
+</table>
+
+<h2>How we got here</h2>
+<table class="tbl">
+<tr><th>When</th><th>Status</th></tr>
+<tr><td>April 2026</td><td>Microsoft introduces Audience generation, “our AI-powered audience assistant that helps advertisers express audience attributes using natural language”, in pilot in the US and Canada for Audience ads.</td></tr>
+<tr><td>September 2026</td><td>Closed beta for Audience campaigns in the US, Canada, the UK and Australia.</td></tr>
+<tr><td>December 2026</td><td>Available to all advertisers in six markets; US pilot sign-ups open until January.</td></tr>
+</table>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Faster audience setup.</b> Turning a customer brief into targeting takes minutes instead of hand-picking segments.</li>
+<li><b>Test it against manual targeting.</b> Run a Copilot audience next to your manual setup in the same Audience campaign structure and compare CPA or ROAS.</li>
+<li><b>Write specific prompts.</b> The more specific the description (who, where, what they need), the more useful the targeting is likely to be. Always review what Copilot selects before you launch.</li>
+<li><b>Check your vertical.</b> If you're in a restricted category, the feature isn't available to you.</li>
+</ul>
+<p>For more Microsoft Ads news, see our articles on <a href="microsoft-ads-automated-bidding-upgrade.html">the automated bidding upgrade</a> and <a href="microsoft-advertising-pinterest-integration.html">the Pinterest integration</a>.</p>
+""",
+    faq=[
+      ("What is Copilot audience generation in Microsoft Ads?", "It is a Copilot feature that turns a plain-language description of your ideal customer into audience targeting for Audience ads."),
+      ("Where is Copilot audience generation available?", "It is reported live for all advertisers in the UK, Ireland, Australia, Canada, New Zealand and India. In the US, pilot sign-ups are open until January."),
+      ("Which campaigns support it?", "Audience ads only for now. More campaign types are planned."),
+      ("Can I edit the audience Copilot creates?", "Yes. You can review and edit the generated targeting, choose what to activate, or switch to manual targeting at any time."),
+      ("Is it available for every industry?", "No. It isn't available for restricted categories and sensitive verticals such as gambling, adult content, health and wellness, and pharmaceuticals."),
+    ],
+    sources=[
+      ("PPC News Feed: Microsoft's Copilot audience generation is now generally available", "https://ppcnewsfeed.com/ppc-news/2026-12/microsoft-copilot-tool-generates-audiences/"),
+      ("Microsoft Advertising: An ads ecosystem built for the AI era (April 2026)", "https://about.ads.microsoft.com/en/blog/post/april-2026/an-ads-ecosystem-built-for-the-ai-era"),
+      ("PPC News Feed: Microsoft Advertising tests Copilot audience generation (September 2026)", "https://ppcnewsfeed.com/ppc-news/2026-09/microsoft-advertising-tests-copilot-audience-generation/"),
+    ],
+),
+dict(
     slug="google-ads-ai-max-feature-performance-search-insights",
     date="2026-12-12",
     modified="2026-12-12",
