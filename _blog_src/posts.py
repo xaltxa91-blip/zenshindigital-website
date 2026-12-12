@@ -29,7 +29,7 @@ dict(
 
 <h2>How it works</h2>
 <ol>
-<li><b>Describe your audience.</b> In an Audience campaign, describe your ideal customer in plain language, for example “small business owners in the UK looking for accounting software”.</li>
+<li><b>Describe your audience.</b> In an Audience campaign, describe your ideal customer in plain language. An illustrative example (ours, not Microsoft's): “small business owners in the UK looking for accounting software”.</li>
 <li><b>Or start from your landing page.</b> Add a landing page URL and Copilot suggests a starting prompt, which you can refine before you click Generate.</li>
 <li><b>Review the targeting.</b> Copilot generates the audience targeting. You can review and edit it, choose what to activate, or switch to manual targeting at any time. Using the Copilot audience is optional.</li>
 <li><b>Track results.</b> Reporting for the Copilot audience appears in the Audiences tab. API users can access existing Copilot audiences in the Audience library.</li>
