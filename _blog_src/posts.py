@@ -8,6 +8,81 @@
 
 POSTS = [
 dict(
+    slug="google-ads-ai-max-feature-performance-search-insights",
+    date="2026-12-12",
+    modified="2026-12-12",
+    platform="Google Ads",
+    title="Google Ads now shows how each AI Max feature performs",
+    seo_title="AI Max Feature Performance Breakdown in Search Insights (Google Ads, Dec 2026)",
+    description="Google Ads Search insights now breaks the Google AI row down by AI Max feature: search term matching, text customization and final URL expansion, alone, in pairs and all three together, with clicks, cost, conversions and ROAS.",
+    image=None,
+    takeaways=[
+      "In Insights and reports > Search insights, the Performance card has an expandable “Google AI” row (labelled “AI Max” in Search-only views).",
+      "Expanding it shows seven buckets: each AI Max feature alone, each pair, and all 3 features together.",
+      "Metrics include impressions, clicks, CTR, CPC, cost, conversions, conversion rate, conversion value and ROAS.",
+      "The breakdown shows contribution, not incrementality. Use experiments to prove whether AI Max drives conversions you wouldn't otherwise get.",
+    ],
+    body="""
+<h2>What's new</h2>
+<p>Google Ads has added more granular AI performance reporting to the <b>Search insights</b> report. Advertisers can now see how individual AI Max features, and combinations of them, contribute to campaign performance. Search Engine Land reported the update on December 11, 2026, after it was spotted in accounts by a paid search specialist, and Google's help page for Search insights describes the breakdown.</p>
+
+<h2>Where to find it</h2>
+<ol>
+<li>In Google Ads, go to <b>Insights and reports &gt; Search insights</b>.</li>
+<li>At the top of the report, the <b>Performance</b> card splits metrics into “All” and “Google AI”. For Search-only views, the label is “AI Max”.</li>
+<li>Expand the <b>Google AI</b> row to see the feature breakdown. ROAS is available under “Columns”.</li>
+</ol>
+
+<h2>The seven feature buckets</h2>
+<table class="tbl">
+<tr><th>Bucket</th><th>What it isolates</th></tr>
+<tr><td>Search term matching only</td><td>Traffic from AI Max matching new search terms, with no AI-modified text or URL</td></tr>
+<tr><td>Text customization only</td><td>Impressions where Google AI customized the ad text</td></tr>
+<tr><td>Final URL expansion only</td><td>Impressions where Google AI sent people to a different landing page</td></tr>
+<tr><td>Search term matching + Text customization</td><td>Both features on the same impression</td></tr>
+<tr><td>Search term matching + Final URL expansion</td><td>Both features on the same impression</td></tr>
+<tr><td>Text customization + Final URL expansion</td><td>Both features on the same impression</td></tr>
+<tr><td>All 3 features</td><td>Matching, customized text and expanded URL together</td></tr>
+</table>
+<p>According to Google, an impression counts toward Google AI if any individual element of the ad impression is generated or modified by Google AI, for example a customized headline or an expanded final URL.</p>
+
+<h2>Metrics available</h2>
+<ul>
+<li>Impressions, clicks and CTR</li>
+<li>Average CPC, average CPM and cost</li>
+<li>Conversions and conversion rate</li>
+<li>Conversion value and conversion value/cost (ROAS)</li>
+</ul>
+
+<h2>Which campaigns</h2>
+<p>Google says Search insights is currently available for Search campaigns, AI Max for Search campaigns and Performance Max campaigns. For AI Max and Performance Max, the Performance card shows the expandable row for AI-driven traffic.</p>
+
+<h2>What it does not show</h2>
+<p>The breakdown shows how each feature contributes to the results you see. It doesn't prove incrementality. It can hint at whether AI features capture new demand or take traffic your keywords would have caught anyway, but controlled experiments are still needed to show whether those conversions would not otherwise have happened.</p>
+<p>Google hasn't published rollout details, so the breakdown may not be in every account yet.</p>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Audit each feature.</b> Compare CPA and ROAS per bucket. If final URL expansion only converts poorly, check the landing pages Google picks and use URL exclusions, or turn the feature off.</li>
+<li><b>Check text customization.</b> If customized text underperforms, review your brand guidelines and the assets Google generates.</li>
+<li><b>Look at the “All 3” bucket.</b> It shows whether AI Max works best as a full package in your account.</li>
+<li><b>Prove it with experiments.</b> Use a Google Ads experiment (AI Max on vs. off) before scaling budget based on this report alone.</li>
+</ul>
+<p>For more on AI Max reporting, see our articles on <a href="google-ai-max-search-term-matchtype.html">the {search_term_matchtype} parameter</a> and <a href="google-ads-exact-phrase-match-ai-overviews-ai-mode.html">exact and phrase match in AI Overviews and AI Mode</a>.</p>
+""",
+    faq=[
+      ("Where can I see AI Max feature performance in Google Ads?", "Go to Insights and reports > Search insights and expand the Google AI row in the Performance card. In Search-only views the row is labelled AI Max."),
+      ("Which AI Max features are broken down?", "Search term matching, text customization and final URL expansion: each alone, each pair, and all 3 features together."),
+      ("What metrics does the breakdown show?", "Impressions, clicks, CTR, average CPC, average CPM, cost, conversions, conversion rate, conversion value and conversion value/cost (ROAS)."),
+      ("Does the breakdown prove AI Max is incremental?", "No. It shows how each feature contributes to results, not whether those conversions would have happened anyway. Use experiments for that."),
+      ("Which campaigns does Search insights cover?", "Google says Search insights is currently available for Search campaigns, AI Max for Search campaigns and Performance Max campaigns."),
+    ],
+    sources=[
+      ("Google Ads Help: About the Search insights report", "https://support.google.com/google-ads/answer/18986070"),
+      ("Search Engine Land: Google Ads adds AI feature performance breakdowns to Search Insights", "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222"),
+    ],
+),
+dict(
     slug="chatgpt-ads-sponsored-business-agent-start-chat",
     date="2026-12-10",
     modified="2026-12-10",
