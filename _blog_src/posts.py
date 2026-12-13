@@ -8,6 +8,71 @@
 
 POSTS = [
 dict(
+    slug="ga4-generative-ai-report-ai-overviews-ai-mode",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="Tracking",
+    title="GA4 now shows how your pages perform in AI Overviews and AI Mode",
+    seo_title="GA4 Generative AI Report: AI Overviews and AI Mode Metrics (Dec 2026)",
+    description="Google Analytics added a Generative AI report on December 10, 2026. It shows impressions, clicks and CTR for each page in AI Overviews and AI Mode, by country and device, for properties linked to Search Console.",
+    image=None,
+    takeaways=[
+      "Google Analytics added a Generative AI report on December 10, 2026, showing how your website performs in AI Overviews and AI Mode in Google Search.",
+      "It shows impressions, clicks and CTR for each page, with country and device breakdowns.",
+      "You need to link your Search Console property to Google Analytics to see it.",
+      "The AI metrics aren't combined with GA4 metrics such as sessions or key events, so you can't see what those visitors did next.",
+    ],
+    body="""
+<h2>What's new</h2>
+<p>Google's <b>What's new in Google Analytics</b> page has an entry dated December 10, 2026 titled “Google Search Generative AI metrics in Google Analytics”. It says: “You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics.”</p>
+<p>A new <b>Generative AI pages report</b> shows impressions, clicks and click-through rate (CTR) for each of your pages, with breakdowns by country and device.</p>
+
+<h2>How to see it</h2>
+<ol>
+<li><b>Link Search Console.</b> Google says: “To see the report, link your Search Console property to Google Analytics.”</li>
+<li><b>Open the report.</b> After linking, the Generative AI report appears in the Search Console collection, under Reports &gt; Search Console &gt; Generative AI.</li>
+</ol>
+
+<h2>What the report shows</h2>
+<table class="tbl">
+<tr><th>Item</th><th>Details</th></tr>
+<tr><td>Features covered</td><td>AI Overviews and AI Mode in Google Search</td></tr>
+<tr><td>Metrics</td><td>Impressions, clicks, CTR</td></tr>
+<tr><td>Dimension</td><td>Page (the URL shown or clicked in a generative AI feature)</td></tr>
+<tr><td>Breakdowns</td><td>Country and device</td></tr>
+<tr><td>Definitions</td><td>Match the Search Console Generative AI performance report</td></tr>
+</table>
+
+<h2>The limit</h2>
+<p>Google's help page says AI Search metrics are displayed separately and aren't combined with Google Analytics metrics such as active users, sessions or key events. So you can see how often a page was shown and clicked in AI features, but not what those visitors did on your site afterwards.</p>
+
+<h2>Background</h2>
+<ul>
+<li>Search Console got its own generative AI visibility reports on June 3, 2026, with impressions only.</li>
+<li>Since December 9, 2026, the Search Console Search Analytics API can return performance for generative AI features only.</li>
+<li>The GA4 report brings the same data into Google Analytics, so you don't need to switch tools.</li>
+</ul>
+
+<h2>What this means for marketers</h2>
+<ul>
+<li><b>Measure AI visibility per page.</b> See which pages appear in AI Overviews and AI Mode, and which ones get clicked.</li>
+<li><b>Compare with organic.</b> Put AI impressions and CTR next to your regular organic search reports to see where clicks are shifting.</li>
+<li><b>Link Search Console now.</b> If your GA4 property isn't linked yet, it only takes a few minutes.</li>
+<li><b>Combine with paid data.</b> Pages that get AI visibility but few clicks can be candidates for paid coverage. Ads can also show in AI Overviews and AI Mode (see <a href="google-ads-exact-phrase-match-ai-overviews-ai-mode.html">our article on exact and phrase match</a>).</li>
+</ul>
+""",
+    faq=[
+      ("Can I see AI Overviews traffic in GA4?", "You can see impressions, clicks and CTR per page for AI Overviews and AI Mode in the new Generative AI report, once Search Console is linked. These metrics aren't combined with GA4 sessions or key events."),
+      ("Where is the Generative AI report in GA4?", "Under Reports > Search Console > Generative AI, after you link your Search Console property."),
+      ("When was the GA4 Generative AI report released?", "Google listed it on December 10, 2026 on the What's new in Google Analytics page."),
+      ("Can I see conversions from AI Overviews in GA4?", "Not in this report. Google says AI Search metrics aren't combined with GA4 metrics such as sessions or key events."),
+    ],
+    sources=[
+      ("Google Analytics Help: What's new in Google Analytics (December 10, 2026)", "https://support.google.com/analytics/answer/9164320"),
+      ("PPC Land: Google Analytics shows AI search clicks, but not what visitors did next", "https://ppc.land/google-analytics-shows-ai-search-clicks-but-not-what-visitors-did-next/"),
+    ],
+),
+dict(
     slug="chatgpt-ads-ask-brand-button-max-cpc-retirement",
     date="2026-12-14",
     modified="2026-12-14",
