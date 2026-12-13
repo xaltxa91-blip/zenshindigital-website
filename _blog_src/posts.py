@@ -8,6 +8,271 @@
 
 POSTS = [
 dict(
+    slug="chatgpt-ads-ask-brand-button-max-cpc-retirement",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="ChatGPT Ads",
+    title="ChatGPT Ads adds an “Ask [brand]” button, and Max CPC retires in January",
+    seo_title="ChatGPT Ads “Ask [brand]” Button, Feeds in ChatGPT and Max CPC Retirement",
+    description="OpenAI told ChatGPT Ads advertisers about four updates: an “Ask [brand] a question” button on Business Agent ads, shareable agent links, product feed setup inside ChatGPT, and the retirement of Max Bid and Max CPC the week of January 4, 2027.",
+    image=None,
+    takeaways=[
+      "Ads with a Business Agent now show an “Ask [brand] a question” button below the ad. Clicking the ad itself still goes to the website.",
+      "A published Business Agent can be shared through a direct link, without running an ad campaign.",
+      "Product feeds can be set up inside ChatGPT with the Ads Manager plugin, by CSV upload, hosted feed URL or SFTP.",
+      "Max Bid and Max CPC retire the week of January 4, 2027. New campaigns already use Target CPA or Target CPC.",
+    ],
+    body="""
+<h2>What OpenAI announced</h2>
+<p>OpenAI emailed ChatGPT Ads advertisers four updates, which Search Engine Roundtable published on December 10, 2026 and Search Engine Land covered the same week.</p>
+
+<h2>1. A new “Ask [brand] a question” button</h2>
+<p>Ads that carry a Business Agent now include an <b>“Ask [brand] a question”</b> button below the ad. It starts a conversation with the brand's agent, while a click on the ad itself still takes people to the website.</p>
+<p>To use the layout, agent chats must be enabled in a conversion campaign. Businesses that published their agent through Business Hub must first connect their Business Profile to their Ads Manager account. For the full setup, see our guide to <a href="chatgpt-ads-sponsored-business-agent-start-chat.html">Sponsored Business Agents</a>.</p>
+
+<h2>2. Shareable Business Agent links</h2>
+<p>A published Business Agent can now be shared through a direct link, so a brand can send people to its agent from its website, emails or social posts. OpenAI's email said: “You do not need to be running an ad campaign to have this feature.”</p>
+
+<h2>3. Product feeds inside ChatGPT</h2>
+<p>Advertisers can set up product feeds without leaving ChatGPT, using the Ads Manager plugin. Feeds can be added by CSV upload, a hosted feed URL or SFTP, and ChatGPT can help check feed imports.</p>
+
+<h2>4. Max Bid and Max CPC retire the week of January 4</h2>
+<p>OpenAI repeated that the Max Bid and Max CPC bidding strategies retire the week of January 4, 2027. Since November 9, 2026, new conversion campaigns use Target CPA and new click campaigns use Target CPC.</p>
+
+<h2>What advertisers should do</h2>
+<ul>
+<li><b>Move bidding before January 4.</b> Switch campaigns still on Max Bid or Max CPC to Target CPA or Target CPC, and give them time to learn before the cut-off.</li>
+<li><b>Test the agent button.</b> If you run a Business Agent, check how the new layout affects clicks to your site versus chats.</li>
+<li><b>Use the share link.</b> The agent link can work on your own site and emails, with no ad spend.</li>
+<li><b>Keep your feed clean.</b> With feeds managed inside ChatGPT, check imports for errors in titles, prices and availability.</li>
+</ul>
+<p>More ChatGPT Ads news: <a href="chatgpt-ads-3-billion-run-rate-cyber-monday.html">the $3B run rate</a> and <a href="chatgpt-ads-reach-frequency-metrics.html">Reach and Frequency metrics</a>.</p>
+""",
+    faq=[
+      ("What is the “Ask [brand] a question” button in ChatGPT Ads?", "It appears below ads that carry a Business Agent and starts a chat with the brand's agent. Clicking the ad itself still goes to the website."),
+      ("When do Max Bid and Max CPC retire in ChatGPT Ads?", "The week of January 4, 2027. Campaigns should move to Target CPA or Target CPC."),
+      ("Do I need to run ads to share my Business Agent?", "No. OpenAI said: “You do not need to be running an ad campaign to have this feature.”"),
+      ("How can I set up a product feed in ChatGPT?", "With the Ads Manager plugin inside ChatGPT, by CSV upload, hosted feed URL or SFTP."),
+    ],
+    sources=[
+      ("Search Engine Land: ChatGPT Ads expands Business Agents and simplifies product feed management", "https://searchengineland.com/chatgpt-ads-expands-business-agents-and-simplifies-product-feed-management-504215"),
+      ("OpenAI Help Center: Setting up a Sponsored Business Agent in Ads Manager", "https://help.openai.com/en/articles/20001651-setting-up-a-sponsored-business-agent-in-ads-manager"),
+    ],
+),
+dict(
+    slug="google-rebuilding-search-ads-ai-early-research-pilot",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="Google Ads",
+    title="Google is rebuilding search ads for AI and piloting ads for early research",
+    seo_title="Google Rebuilding Search Ads for AI: Nick Fox on the Early Research Ads Pilot",
+    description="Google's Nick Fox said Google is piloting ads for early research questions in Search and rebuilding its search ads for AI, rather than placing today's formats inside AI answers. Here is what was said and what is still unknown.",
+    image=None,
+    takeaways=[
+      "Nick Fox, Google's SVP of Knowledge and Information, said at Fortune Brainstorm AI on December 7, 2026 that Google started piloting ads for early research questions in Search in the past couple of weeks.",
+      "He said the pilot is in “early stages” and that AI search is entering a second phase, monetization, which will take time.",
+      "Fox said Google is rebuilding search ads for AI rather than placing standard ads inside AI answers.",
+      "Not confirmed: Google has published no documentation, markets, advertisers or pricing for the pilot.",
+    ],
+    body="""
+<h2>What Nick Fox said</h2>
+<p>Nick Fox, Google's senior vice president of Knowledge and Information, spoke at <b>Fortune Brainstorm AI</b> in San Francisco on December 7, 2026. He said Google started piloting ads for early research questions in Search in the past couple of weeks, and that the pilot is in “early stages”.</p>
+<p>Fox said Google has never really had a search ad product built for this earlier, research stage of the journey. He described Google's move to AI search in two phases: first the user side, and now a monetization phase that will take time.</p>
+
+<h2>Rebuilding, not bolting on</h2>
+<p>Fox said Google won't simply place today's search ads inside AI answers and hope for the best. Instead, it is rebuilding its search ads for AI search. He repeated the point in a post on X on December 8.</p>
+
+<h2>A note on the name</h2>
+<p>Some early reports called the pilot “discovery ads”. Search Engine Journal corrected its report on December 8: “discovery ads” was Fox's description of the pilot, not a Google product name.</p>
+
+<h2>What is not confirmed</h2>
+<ul>
+<li>Google has published no official documentation of the pilot.</li>
+<li>No markets, participating advertisers, formats or pricing have been shared.</li>
+</ul>
+
+<h2>What already exists</h2>
+<p>Existing Search, Shopping and Performance Max campaigns are already eligible to serve ads in AI Overviews and AI Mode. Exact and phrase match keywords can also serve there for queries with direct commercial intent (see <a href="google-ads-exact-phrase-match-ai-overviews-ai-mode.html">our article</a>). Separately, a Google DeepMind job listing describes plans to <a href="google-gemini-app-ads-deepmind-job-listing.html">bring advertising to the Gemini app</a>.</p>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Search is moving up the funnel.</b> Ads for early research questions would reach people before they know which product they want.</li>
+<li><b>Prepare your feeds and assets.</b> AI formats rely on product data, images and landing pages more than on keyword lists.</li>
+<li><b>Test broad match and AI Max.</b> These already reach longer, exploratory questions in AI Overviews and AI Mode.</li>
+<li><b>Wait for details.</b> Don't change strategy for a pilot with no public format or rollout yet.</li>
+</ul>
+""",
+    faq=[
+      ("Is Google testing ads for early research queries?", "Yes. Nick Fox said on December 7, 2026 that Google started piloting ads for early research questions in Search in the past couple of weeks. The pilot is in early stages."),
+      ("Are “discovery ads” a new Google Ads product?", "No product with that name has been announced. Search Engine Journal clarified that “discovery ads” was Fox's description of the pilot, not a product name."),
+      ("Can advertisers join the pilot?", "Google hasn't shared how advertisers are selected, or any markets or pricing."),
+      ("Can my ads already show in AI Overviews and AI Mode?", "Yes. Existing Search, Shopping and Performance Max campaigns are eligible by default."),
+    ],
+    sources=[
+      ("PPC Land: Google pilots Search ads for people who are just looking, Nick Fox says", "https://ppc.land/google-pilots-search-ads-for-people-who-are-just-looking-nick-fox-says/"),
+      ("Search Engine Journal: Google tests ads for early research questions in Search", "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/"),
+    ],
+),
+dict(
+    slug="youtube-ads-checkout-google-pay-demand-gen-pmax",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="Google Ads",
+    title="YouTube ads now have built-in checkout with Google Pay (US)",
+    seo_title="YouTube Ads Checkout with Google Pay: Demand Gen and PMax (US, Dec 2026)",
+    description="Google made checkout in YouTube ads, powered by the Universal Commerce Protocol (UCP), generally available in the US on mobile and connected TVs. Shoppers pay with Google Pay in Demand Gen and Performance Max ads, with products from your Merchant Center feed.",
+    image=None,
+    takeaways=[
+      "UCP-powered checkout in YouTube ads is rolling out to general availability in the US, on mobile devices and connected TVs.",
+      "Shoppers can buy directly from the ad with Google Pay, without visiting the retailer's website.",
+      "It works in Demand Gen and Performance Max campaigns, through Google Ads and Display & Video 360.",
+      "Products come from your Google Merchant Center feed, so your feed effectively becomes your YouTube creative.",
+    ],
+    body="""
+<h2>What Google announced</h2>
+<p>On December 10, 2026, Google expanded its <b>Universal Commerce Protocol (UCP)</b> to YouTube Ads. Checkout in YouTube ads is rolling out to general availability in the US, on both mobile devices and connected TVs. Ashish Gupta, Google's VP/GM of Merchant Shopping, announced it in a blog post.</p>
+
+<h2>How it works</h2>
+<ul>
+<li>Shoppers complete purchases directly from the ad using <b>Google Pay</b>, without leaving YouTube.</li>
+<li>Checkout is supported in <b>Demand Gen and Performance Max</b> campaigns, through Google Ads and Display & Video 360.</li>
+<li>Products come from the advertiser's <b>Google Merchant Center feed</b>, so the ad reflects the current catalog and inventory.</li>
+<li>The same checkout is already available in the Gemini app and Google's AI Mode.</li>
+</ul>
+
+<h2>Availability</h2>
+<table class="tbl">
+<tr><th>Topic</th><th>Details</th></tr>
+<tr><td>Market</td><td>United States</td></tr>
+<tr><td>Screens</td><td>Mobile and connected TV</td></tr>
+<tr><td>Campaigns</td><td>Demand Gen and Performance Max (Google Ads and Display & Video 360)</td></tr>
+<tr><td>Payment</td><td>Google Pay</td></tr>
+<tr><td>Product data</td><td>Google Merchant Center feed</td></tr>
+</table>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>YouTube becomes a point of sale.</b> A video ad can now take the order, not only drive traffic.</li>
+<li><b>Your feed is your creative.</b> Titles, images, prices and stock from Merchant Center are what viewers see. Fix errors and disapprovals first.</li>
+<li><b>Check measurement.</b> Purchases that happen inside the ad don't pass through your website, so review how they show up in your reporting.</li>
+<li><b>US only for now.</b> Advertisers outside the US should keep an eye on future expansion.</li>
+</ul>
+""",
+    faq=[
+      ("Can people buy directly from YouTube ads?", "Yes, in the US. UCP-powered checkout lets shoppers pay with Google Pay directly from YouTube ads on mobile and connected TVs."),
+      ("Which campaigns support YouTube ads checkout?", "Demand Gen and Performance Max, through Google Ads and Display & Video 360."),
+      ("Where do the products in the ad come from?", "From the advertiser's Google Merchant Center feed, reflecting current catalog and inventory."),
+      ("Is YouTube ads checkout available outside the US?", "Not yet. The general availability rollout covers the US."),
+    ],
+    sources=[
+      ("Search Engine Land: Google brings direct checkout to YouTube Ads and expands ecommerce integrations", "https://searchengineland.com/google-brings-direct-checkout-to-youtube-ads-and-expands-ecommerce-integrations-504145"),
+      ("MediaPost: Google places checkout directly inside YouTube ads", "https://www.mediapost.com/publications/article/420003/google-places-checkout-directly-inside-youtube-ads.html"),
+    ],
+),
+dict(
+    slug="eu-general-court-meta-behavioural-ads-consent-ruling",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="Meta Ads",
+    title="EU court upholds the ban on Meta's behavioural ads without consent",
+    seo_title="EU General Court Upholds Meta Behavioural Ads Ban (Case T-8/24, Dec 2026)",
+    description="On December 9, 2026 the EU General Court dismissed Meta's challenge in Case T-8/24 and upheld the 2023 EDPB decision that bars Meta from using Facebook and Instagram data for behavioural ads on the basis of contract or legitimate interest.",
+    image=None,
+    takeaways=[
+      "The EU General Court dismissed Meta's case T-8/24 on December 9, 2026 and upheld the European Data Protection Board's urgent binding decision of October 27, 2023.",
+      "The decision bars Meta from relying on contract or legitimate interest to process Facebook and Instagram data for behavioural advertising in the EEA.",
+      "The 2023 order is what pushed Meta to its pay-or-consent model in Europe.",
+      "Meta can still appeal to the Court of Justice on points of law.",
+    ],
+    body="""
+<h2>What the court decided</h2>
+<p>On December 9, 2026, the <b>General Court of the European Union</b> dismissed Meta's challenge in Case T-8/24, Meta Platforms Ireland v European Data Protection Board. It upheld the EDPB's urgent binding decision of October 27, 2023.</p>
+<p>That decision bars Meta from relying on its user contract or its own legitimate interests to process Facebook and Instagram data for behavioural advertising. It has applied across the European Economic Area since November 2023.</p>
+<p>In its press release, the court said that users of Facebook and Instagram “could not reasonably expect Meta to massively collect their data and track their behavior to offer them targeted advertising without their consent.” It also found the EDPB's urgent intervention justified.</p>
+
+<h2>Background</h2>
+<table class="tbl">
+<tr><th>When</th><th>What happened</th></tr>
+<tr><td>September 26, 2023</td><td>Norway's data protection authority asks the EDPB for an urgent binding decision</td></tr>
+<tr><td>October 27, 2023</td><td>The EDPB adopts the decision, applying across the EEA</td></tr>
+<tr><td>November 2023</td><td>Meta moves to its pay-or-consent model in Europe</td></tr>
+<tr><td>December 9, 2026</td><td>The General Court dismisses Meta's challenge</td></tr>
+</table>
+
+<h2>What happens next</h2>
+<p>General Court judgments can be appealed to the Court of Justice of the EU on points of law. Meta hasn't said publicly whether it will appeal.</p>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Nothing changes overnight.</b> The ruling confirms rules that have applied since late 2023.</li>
+<li><b>EU targeting signals stay limited.</b> Behavioural ads in the EEA depend on users who consent, so expect smaller pools of personal signals.</li>
+<li><b>First-party data matters more.</b> A solid Conversions API setup with consented first-party data helps Meta's delivery and measurement.</li>
+<li><b>Broad targeting and creative do more of the work.</b> With fewer signals, strong creative and broad audiences matter more in Europe.</li>
+</ul>
+""",
+    faq=[
+      ("What did the EU General Court decide about Meta?", "On December 9, 2026 it dismissed Meta's challenge (Case T-8/24) and upheld the EDPB's 2023 decision barring Meta from using contract or legitimate interest as the legal basis for behavioural ads based on Facebook and Instagram data."),
+      ("Does this change Meta ads in Europe right away?", "No. The ruling confirms a decision that has applied across the EEA since November 2023."),
+      ("Can Meta appeal?", "Yes. General Court judgments can be appealed to the Court of Justice of the EU on points of law."),
+      ("What should advertisers do?", "Keep a strong Conversions API setup with consented first-party data, and rely more on broad targeting and creative in the EEA."),
+    ],
+    sources=[
+      ("The Next Web: Meta loses EU court fight over ban on its targeted advertising", "https://thenextweb.com/news/meta-loses-eu-court-targeted-advertising-ban"),
+      ("PPC Land: Meta loses EU court fight on ad data", "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"),
+    ],
+),
+dict(
+    slug="ga4-multi-source-event-deduplication-transaction-id",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="Tracking",
+    title="GA4 now deduplicates purchases from tags and uploads by transaction ID",
+    seo_title="GA4 Multi-Source Event Deduplication by Transaction ID (Dec 2026)",
+    description="Google Analytics now reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn't counted twice.",
+    image=None,
+    takeaways=[
+      "Google's release note of December 11, 2026 says multi-source event deduplication using transaction IDs is now available in Google Analytics.",
+      "Purchases uploaded through data import or server-to-server are matched to tag and SDK events by transaction ID, preventing duplicate counts.",
+      "The transaction ID must match exactly. Never send an empty transaction ID.",
+      "Events named exactly “refund” are excluded from this deduplication.",
+    ],
+    body="""
+<h2>What changed</h2>
+<p>Google's <b>What's new in Google Analytics</b> page lists a release on December 11, 2026 called “Multi-source event deduplication”. Google says: “Support for multi-source event deduplication using transaction IDs is now available in Google Analytics.”</p>
+<p>When you upload purchase events using data import or server-to-server solutions, unique transaction IDs reconcile that data with events collected from your website tags or SDKs. Matching transaction IDs prevent duplicate counts in your reports.</p>
+
+<h2>Why it matters</h2>
+<p>Many businesses send purchases to GA4 from more than one place: the website tag, plus a CRM upload or a server-side integration that catches orders the tag missed. Without deduplication, the same order could be counted twice and revenue looks higher than it is.</p>
+
+<h2>Rules to know</h2>
+<ul>
+<li><b>Use the same transaction ID everywhere.</b> The ID sent from your server or CRM must match the one on the website exactly.</li>
+<li><b>Never send an empty transaction ID.</b> Google's help page warns that GA4 deduplicates all purchase events with an empty transaction_id against each other.</li>
+<li><b>Refunds are excluded.</b> According to Google's documentation, standard refund events (where the event name is exactly “refund”) are excluded from multi-source deduplication.</li>
+<li><b>Web streams.</b> Google's existing help page notes that transaction ID deduplication works for data collected through web streams, not app streams.</li>
+</ul>
+
+<h2>What to check now</h2>
+<ul>
+<li><b>Audit your transaction IDs.</b> Compare the IDs sent by your tag and by your server or CRM for the same orders.</li>
+<li><b>Recheck revenue.</b> If you send purchases from several sources, your GA4 revenue may drop to the real number. That's a fix, not a loss.</li>
+<li><b>Tell your team.</b> A change in reported revenue after December 11 may come from deduplication, not performance.</li>
+</ul>
+<p>Need help with tracking? See our guide to <a href="gtm-tracking-implementation-with-claude.html">GTM tracking for Google Ads, Meta and GA4</a>.</p>
+""",
+    faq=[
+      ("What is multi-source event deduplication in GA4?", "It reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn't counted twice."),
+      ("When was it released?", "Google listed it on December 11, 2026 on the What's new in Google Analytics page."),
+      ("What do I need for it to work?", "A unique transaction ID that matches exactly across your tag and your uploads or server-side events."),
+      ("Are refunds deduplicated?", "No. Events named exactly “refund” are excluded from multi-source deduplication."),
+    ],
+    sources=[
+      ("Google Analytics Help: What's new in Google Analytics (December 11, 2026)", "https://support.google.com/analytics/answer/9164320"),
+      ("Google Analytics Help: Minimize duplicate key events with transaction IDs", "https://support.google.com/analytics/answer/12313109"),
+      ("PPC Land: Google Analytics drops duplicate purchases across tags and uploads", "https://ppc.land/google-analytics-drops-duplicate-purchases-across-tags-and-uploads/"),
+    ],
+),
+dict(
     slug="microsoft-ads-copilot-audience-generation-available",
     date="2026-12-13",
     modified="2026-12-13",

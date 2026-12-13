@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GA4 Multi-Source Event Deduplication by Transaction ID (Dec 2026) | Zenshin Digital</title>
+  <meta name="description" content="Google Analytics now reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn&#x27;t counted twice." />
+  <link rel="canonical" href="https://zenshindigital.com/blog/ga4-multi-source-event-deduplication-transaction-id.html" />
+  <meta property="og:title" content="GA4 Multi-Source Event Deduplication by Transaction ID (Dec 2026) | Zenshin Digital" />
+  <meta property="og:description" content="Google Analytics now reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn&#x27;t counted twice." />
+  <meta property="og:url" content="https://zenshindigital.com/blog/ga4-multi-source-event-deduplication-transaction-id.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://zenshindigital.com/blog/og/ga4-multi-source-event-deduplication-transaction-id.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://zenshindigital.com/blog/og/ga4-multi-source-event-deduplication-transaction-id.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/blog/blog.css?v=130b3516" />
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/zenshin-icon-dark-bg.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GA4 now deduplicates purchases from tags and uploads by transaction ID", "description": "Google Analytics now reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn't counted twice.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": ["https://zenshindigital.com/blog/og/ga4-multi-source-event-deduplication-transaction-id.png"], "mainEntityOfPage": "https://zenshindigital.com/blog/ga4-multi-source-event-deduplication-transaction-id.html", "author": {"@type": "Person", "name": "Xabier Urrutia", "url": "https://zenshindigital.com/#about"}, "publisher": {"@type": "Organization", "name": "Zenshin Digital", "url": "https://zenshindigital.com"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is multi-source event deduplication in GA4?", "acceptedAnswer": {"@type": "Answer", "text": "It reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn't counted twice."}}, {"@type": "Question", "name": "When was it released?", "acceptedAnswer": {"@type": "Answer", "text": "Google listed it on December 11, 2026 on the What's new in Google Analytics page."}}, {"@type": "Question", "name": "What do I need for it to work?", "acceptedAnswer": {"@type": "Answer", "text": "A unique transaction ID that matches exactly across your tag and your uploads or server-side events."}}, {"@type": "Question", "name": "Are refunds deduplicated?", "acceptedAnswer": {"@type": "Answer", "text": "No. Events named exactly “refund” are excluded from multi-source deduplication."}}]}</script>
+</head>
+<body class="light">
+<header class="bnav"><div class="bwrap bnav-in">
+  <a href="/" class="logo"><img class="logo-i" src="/assets/brand/zenshin-icon.svg" alt="" width="32" height="32">Zenshin Digital</a>
+  <nav><a href="/blog/">Blog</a><a href="/#about">About</a><a href="mailto:hello@zenshindigital.com?subject=Strategy%20call" class="btn">Book a Call</a></nav>
+</div></header>
+
+<main class="bwrap art">
+  <a class="back" href="/blog/">← All articles</a>
+  <div class="meta"><span class="tag">Tracking</span><time datetime="2026-12-14">December 14, 2026</time><span></span><span>By Xabier Urrutia</span></div>
+  <h1>GA4 now deduplicates purchases from tags and uploads by transaction ID</h1>
+  <p class="lede">Google Analytics now reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn&#x27;t counted twice.</p>
+  <div class="takeaways"><h2>Key facts</h2><ul><li>Google&#x27;s release note of December 11, 2026 says multi-source event deduplication using transaction IDs is now available in Google Analytics.</li><li>Purchases uploaded through data import or server-to-server are matched to tag and SDK events by transaction ID, preventing duplicate counts.</li><li>The transaction ID must match exactly. Never send an empty transaction ID.</li><li>Events named exactly “refund” are excluded from this deduplication.</li></ul></div>
+  
+  <div class="content">
+    
+<h2>What changed</h2>
+<p>Google's <b>What's new in Google Analytics</b> page lists a release on December 11, 2026 called “Multi-source event deduplication”. Google says: “Support for multi-source event deduplication using transaction IDs is now available in Google Analytics.”</p>
+<p>When you upload purchase events using data import or server-to-server solutions, unique transaction IDs reconcile that data with events collected from your website tags or SDKs. Matching transaction IDs prevent duplicate counts in your reports.</p>
+
+<h2>Why it matters</h2>
+<p>Many businesses send purchases to GA4 from more than one place: the website tag, plus a CRM upload or a server-side integration that catches orders the tag missed. Without deduplication, the same order could be counted twice and revenue looks higher than it is.</p>
+
+<h2>Rules to know</h2>
+<ul>
+<li><b>Use the same transaction ID everywhere.</b> The ID sent from your server or CRM must match the one on the website exactly.</li>
+<li><b>Never send an empty transaction ID.</b> Google's help page warns that GA4 deduplicates all purchase events with an empty transaction_id against each other.</li>
+<li><b>Refunds are excluded.</b> According to Google's documentation, standard refund events (where the event name is exactly “refund”) are excluded from multi-source deduplication.</li>
+<li><b>Web streams.</b> Google's existing help page notes that transaction ID deduplication works for data collected through web streams, not app streams.</li>
+</ul>
+
+<h2>What to check now</h2>
+<ul>
+<li><b>Audit your transaction IDs.</b> Compare the IDs sent by your tag and by your server or CRM for the same orders.</li>
+<li><b>Recheck revenue.</b> If you send purchases from several sources, your GA4 revenue may drop to the real number. That's a fix, not a loss.</li>
+<li><b>Tell your team.</b> A change in reported revenue after December 11 may come from deduplication, not performance.</li>
+</ul>
+<p>Need help with tracking? See our guide to <a href="gtm-tracking-implementation-with-claude.html">GTM tracking for Google Ads, Meta and GA4</a>.</p>
+
+    <h2>FAQ</h2><div class="faq"><details><summary>What is multi-source event deduplication in GA4?</summary><p>It reconciles purchases uploaded through data import or server-to-server with purchases from website tags and SDKs, using transaction IDs, so the same sale isn&#x27;t counted twice.</p></details><details><summary>When was it released?</summary><p>Google listed it on December 11, 2026 on the What&#x27;s new in Google Analytics page.</p></details><details><summary>What do I need for it to work?</summary><p>A unique transaction ID that matches exactly across your tag and your uploads or server-side events.</p></details><details><summary>Are refunds deduplicated?</summary><p>No. Events named exactly “refund” are excluded from multi-source deduplication.</p></details></div>
+    <div class="sources"><h2>Sources</h2><ul><li><a href="https://support.google.com/analytics/answer/9164320" rel="noopener" target="_blank">Google Analytics Help: What&#x27;s new in Google Analytics (December 11, 2026)</a></li><li><a href="https://support.google.com/analytics/answer/12313109" rel="noopener" target="_blank">Google Analytics Help: Minimize duplicate key events with transaction IDs</a></li><li><a href="https://ppc.land/google-analytics-drops-duplicate-purchases-across-tags-and-uploads/" rel="noopener" target="_blank">PPC Land: Google Analytics drops duplicate purchases across tags and uploads</a></li></ul></div>
+  </div>
+  
+  <aside class="author">
+  <img src="/assets/img/xabier-urrutia.jpg" alt="Xabier Urrutia" width="72" height="72">
+  <div><strong>Xabier Urrutia</strong>
+  <span>Performance marketing &amp; growth, with experience at Google, Meta, GroupM and Semrush. $100M+ in ad spend managed across Google, Meta, Amazon, LinkedIn, TikTok and more.</span></div>
+</aside>
+  <section class="bcta">
+  <h2>Need help with your paid media?</h2>
+  <p>Book a free 30-minute strategy call. We'll review your current setup and identify quick wins.</p>
+  <a class="btn" href="mailto:hello@zenshindigital.com?subject=Strategy%20call">Book a Free Strategy Call</a>
+</section>
+  <section class="more"><h2>More paid media news</h2><a class="more-item" href="/blog/chatgpt-ads-ask-brand-button-max-cpc-retirement.html"><span class="tag">ChatGPT Ads</span>ChatGPT Ads adds an “Ask [brand]” button, and Max CPC retires in January</a><a class="more-item" href="/blog/google-rebuilding-search-ads-ai-early-research-pilot.html"><span class="tag">Google Ads</span>Google is rebuilding search ads for AI and piloting ads for early research</a><a class="more-item" href="/blog/youtube-ads-checkout-google-pay-demand-gen-pmax.html"><span class="tag">Google Ads</span>YouTube ads now have built-in checkout with Google Pay (US)</a></section>
+</main>
+<footer class="bfoot"><div class="bwrap">
+  <span>© 2026 Zenshin Digital</span>
+  <span><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy.html">Privacy Policy</a></span>
+</div></footer>
+</body></html>
