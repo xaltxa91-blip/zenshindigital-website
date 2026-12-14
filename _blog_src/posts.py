@@ -8,6 +8,69 @@
 
 POSTS = [
 dict(
+    slug="google-gemini-agent-shopping-deals-google-pay",
+    date="2026-12-14",
+    modified="2026-12-14",
+    platform="AI Agents",
+    title="Google's new Gemini agent can shop for your customers",
+    seo_title="Google's Gemini Agent Monitors Deals and Checks Out with Google Pay (Dec 2026)",
+    description="Google launched a new Gemini agent that can monitor any product for deals and check out with Google Pay when a promo hits. It's free for eligible users in the US, Canada, Australia and South Korea. Here's what it means for advertisers and retailers.",
+    image=None,
+    takeaways=[
+      "Google launched a new Gemini agent, available through the “Agent” tab in the Gemini app, on December 14, 2026.",
+      "Users can have Gemini monitor for deals on any product and check out with Google Pay when a promo hits. Google Pay checkout is only available in the US.",
+      "It's available at no cost to eligible users in the US, Canada, Australia and South Korea, with more countries early next year.",
+      "On eligible products, checkout will soon be powered by the Universal Commerce Protocol (UCP).",
+    ],
+    body="""
+<h2>What Google launched</h2>
+<p>On December 14, 2026, Google introduced a new <b>Gemini agent</b>, reached through the “Agent” tab in the Gemini app. According to Google, it is available at no cost to eligible users in the US, Canada, Australia and South Korea, with more countries coming early next year.</p>
+<p>The agent handles everyday tasks across the web and Google's apps. Shopping is one of the headline features.</p>
+
+<h2>What it can do for shoppers</h2>
+<ul>
+<li><b>Monitor deals:</b> “Have Gemini monitor for deals on any product and securely check out with Google Pay when a promo hits.” Google Pay checkout is only available in the US.</li>
+<li><b>Research:</b> it can research products and prices across the web.</li>
+<li><b>Agentic checkout:</b> “On eligible products, checkout will soon be powered by the Universal Commerce Protocol (UCP).”</li>
+</ul>
+
+<h2>Other things the agent can do</h2>
+<ul>
+<li>Pull deadlines or household emails onto Google Calendar and stage draft replies in Gmail.</li>
+<li>Flag unpaid invoices, double-bookings and urgent emails.</li>
+<li>Call businesses to compare quotes or book appointments (US, Canada, Australia and New Zealand only).</li>
+<li>With permission, sign in through Google Password Manager.</li>
+</ul>
+
+<h2>Availability</h2>
+<table class="tbl">
+<tr><th>Feature</th><th>Where</th></tr>
+<tr><td>Gemini agent</td><td>Free for eligible users in the US, Canada, Australia and South Korea; more countries early next year</td></tr>
+<tr><td>Google Pay checkout</td><td>US only</td></tr>
+<tr><td>Calling businesses</td><td>US, Canada, Australia, New Zealand</td></tr>
+<tr><td>UCP checkout</td><td>Coming soon, on eligible products</td></tr>
+</table>
+
+<h2>What this means for advertisers and retailers</h2>
+<ul>
+<li><b>Your promos are now read by agents.</b> An agent watching for a price drop acts the moment your promotion goes live. Promotions need to be accurate and visible in your product data.</li>
+<li><b>Your feed is your storefront.</b> Prices, availability and product details must be correct and up to date, because an agent may buy without the shopper ever visiting your product page.</li>
+<li><b>UCP is becoming the standard.</b> Google is using the same Universal Commerce Protocol for checkout in AI Mode, the Gemini app and <a href="youtube-ads-checkout-google-pay-demand-gen-pmax.html">YouTube ads</a>. Retailers should watch how to become eligible.</li>
+<li><b>Measurement gets harder.</b> Purchases completed by an agent may never touch your website, so plan how you'll attribute them.</li>
+</ul>
+<p>Related: AI shopping agents already <a href="ai-shopping-agents-black-friday-2026-datadome.html">grew faster than human visitors on Black Friday</a>, and Google is <a href="google-gemini-app-ads-deepmind-job-listing.html">hiring to bring ads to the Gemini app</a>.</p>
+""",
+    faq=[
+      ("What is the new Gemini agent?", "An agent in the Gemini app, reached through the “Agent” tab, that can handle tasks like monitoring deals, researching products, managing email and calendar, and calling businesses."),
+      ("Can Gemini buy products for users?", "Yes. Users can have Gemini monitor for deals on any product and check out with Google Pay when a promo hits. Google Pay checkout is only available in the US."),
+      ("Is the Gemini agent free?", "Google says it's available at no cost to eligible users in the US, Canada, Australia and South Korea."),
+      ("What does this mean for retailers?", "Accurate prices, promotions and stock in your product data matter more, because agents may act on them directly. UCP-powered checkout is coming soon on eligible products."),
+    ],
+    sources=[
+      ("Google: Introducing the new Gemini agent", "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"),
+    ],
+),
+dict(
     slug="ga4-generative-ai-report-ai-overviews-ai-mode",
     date="2026-12-14",
     modified="2026-12-14",
