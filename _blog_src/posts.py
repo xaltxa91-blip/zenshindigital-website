@@ -8,6 +8,55 @@
 
 POSTS = [
 dict(
+    slug="chatgpt-ads-chinese-brands-bluemedia-meetsocial-tec-do",
+    date="2026-12-15",
+    modified="2026-12-15",
+    platform="ChatGPT Ads",
+    title="Chinese brands are buying ChatGPT ads through BlueMedia, Meetsocial and Tec-Do",
+    seo_title="OpenAI Sells ChatGPT Ads to Chinese Brands via BlueMedia, Meetsocial, Tec-Do",
+    description="OpenAI confirmed to Bloomberg that it works with Chinese ad firms BlueMedia, Meetsocial Group and Tec-Do to sell ChatGPT ads to Chinese brands targeting users outside mainland China. Bloomberg saw ads from Trip.com and TCL.",
+    image=None,
+    takeaways=[
+      "OpenAI has worked in recent months with three Chinese ad firms, BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese companies in overseas markets.",
+      "An OpenAI spokesperson confirmed the partnerships to Bloomberg, which reported the story on December 15, 2026.",
+      "Bloomberg said it saw ChatGPT ads for travel agency Trip.com and electronics maker TCL.",
+      "ChatGPT isn't available in mainland China and Hong Kong, so the ads target users in other markets.",
+    ],
+    body="""
+<h2>What was reported</h2>
+<p>On December 15, 2026, Bloomberg reported that OpenAI has been working with Chinese advertising firms to sell ChatGPT ads to Chinese brands that target users outside mainland China. An OpenAI spokesperson confirmed the partnerships to Bloomberg.</p>
+<p>Bloomberg said it saw ChatGPT ads for the travel agency <b>Trip.com</b> and the electronics maker <b>TCL</b>.</p>
+
+<h2>The three partners</h2>
+<table class="tbl">
+<tr><th>Partner</th><th>Based in</th><th>What they said</th></tr>
+<tr><td>BlueMedia (unit of BlueFocus)</td><td>Beijing</td><td>Said in November 2026 that it had started ChatGPT ad campaigns for its first group of brand clients</td></tr>
+<tr><td>Meetsocial Group</td><td>Shanghai</td><td>Announced a tie-up in November 2026</td></tr>
+<tr><td>Tec-Do</td><td>Guangzhou</td><td>Said in July 2026 that it had become a technology partner for ChatGPT ads, after invite-only tests since June</td></tr>
+</table>
+
+<h2>Why the ads target users abroad</h2>
+<p>OpenAI's models are unavailable in mainland China and Hong Kong. Businesses based there can still advertise to users in other markets through authorised advertising partners, which is the role these agencies play. Meta and Google have long worked with Chinese ad agencies in a similar way.</p>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>More competition in some auctions.</b> If you sell cross-border, especially in travel and consumer electronics, you may see new competitors in your ChatGPT auctions.</li>
+<li><b>The advertiser base keeps growing.</b> OpenAI said in October that more than 100,000 advertisers have run campaigns, and the business recently passed a <a href="chatgpt-ads-3-billion-run-rate-cyber-monday.html">$3B annualized run rate</a> on Cyber Monday.</li>
+<li><b>Watch your metrics.</b> Track CPCs and impression share in categories where Chinese brands are strong, and compare them over the coming weeks.</li>
+</ul>
+""",
+    faq=[
+      ("Can Chinese companies buy ChatGPT ads?", "Yes, through authorised partners. OpenAI confirmed to Bloomberg that it works with BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese brands targeting users outside mainland China."),
+      ("Which Chinese brands advertise on ChatGPT?", "Bloomberg said it saw ChatGPT ads for Trip.com and TCL."),
+      ("Are ChatGPT ads shown in China?", "No. OpenAI's models are unavailable in mainland China and Hong Kong, so the ads target users in other markets."),
+      ("What does this mean for my ChatGPT campaigns?", "If you sell cross-border, you may see more competition in your auctions. Keep an eye on CPCs and impression share."),
+    ],
+    sources=[
+      ("Quartz: OpenAI taps Chinese advertising firms to boost revenue before its IPO", "https://qz.com/openai-chinese-ad-firms-chatgpt-revenue-ipo-121526"),
+      ("Yahoo Finance: OpenAI enlists Chinese ad agencies to attract overseas advertisers", "https://uk.finance.yahoo.com/news/openai-enlists-chinese-ad-agencies-090000399.html"),
+    ],
+),
+dict(
     slug="google-gemini-agent-shopping-deals-google-pay",
     date="2026-12-14",
     modified="2026-12-14",
