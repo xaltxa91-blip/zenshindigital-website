@@ -14,11 +14,11 @@ dict(
     platform="Google Ads",
     title="Google brings ads in AI Mode and AI Overviews to Brazil and Mexico",
     seo_title="Google Ads in AI Mode and AI Overviews Now in Brazil and Mexico (Dec 2026)",
-    description="Google's VP of Global Ads Dan Taylor announced on December 16, 2026 that ads in AI Mode and AI Overviews are coming to users in Brazil and Mexico, the first markets beyond the English-language expansion. Existing Search, Shopping and PMax campaigns are eligible.",
+    description="Google's VP of Global Ads Dan Taylor announced on December 16, 2026 that ads in AI Mode and AI Overviews are coming to users in Brazil and Mexico, following the English-language expansion in October. Existing Search, Shopping and PMax campaigns are eligible.",
     image=None,
     takeaways=[
       "Dan Taylor, VP of Global Ads at Google, announced on December 16, 2026 that Google is bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico.",
-      "Until now, ads in AI Mode had expanded to English-language markets. Portuguese and Spanish are the main languages in Brazil and Mexico.",
+      "Until now, the expansion of ads in AI Mode covered English-language ads. Google hasn't said whether the ads in Brazil and Mexico run in Portuguese and Spanish.",
       "Existing Search, Shopping and Performance Max campaigns can serve there without advertisers turning anything on.",
       "The UK, also planned for Q4 2026, was not part of this announcement.",
     ],
@@ -35,7 +35,7 @@ dict(
 </table>
 
 <h2>Why it matters</h2>
-<p>Brazil and Mexico are the first markets in this expansion where English isn't the main language: Portuguese is spoken in Brazil and Spanish in Mexico. Google hasn't detailed which languages the ads run in, so check your own campaigns and reports.</p>
+<p>The October expansion covered English-language ads. Portuguese is the main language in Brazil and Spanish in Mexico, but Google hasn't detailed which languages the ads run in, so check your own campaigns and reports.</p>
 
 <h2>Which campaigns are eligible</h2>
 <ul>
@@ -55,7 +55,7 @@ dict(
     faq=[
       ("Are Google ads available in AI Mode in Brazil and Mexico?", "Yes. Google's VP of Global Ads Dan Taylor announced on December 16, 2026 that Google is bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico."),
       ("Do I need a new campaign for AI Mode ads?", "No. Existing Search, Shopping and Performance Max campaigns can serve there without advertisers turning anything on."),
-      ("Are AI Mode ads in Spanish and Portuguese?", "Google hasn't detailed the languages. Brazil and Mexico are the first markets in this expansion where English isn't the main language."),
+      ("Are AI Mode ads in Spanish and Portuguese?", "Google hasn't detailed the languages. The earlier expansion covered English-language ads."),
       ("Is the UK included?", "Not in this announcement. Google had planned Brazil, Mexico and the UK for Q4 2026."),
     ],
     sources=[
