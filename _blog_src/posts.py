@@ -8,6 +8,69 @@
 
 POSTS = [
 dict(
+    slug="meta-pixel-automatic-events-opt-out-30-days",
+    date="2026-12-16",
+    modified="2026-12-16",
+    platform="Meta Ads",
+    title="Meta's automatic events turn on for eligible Pixels unless you opt out",
+    seo_title="Meta Pixel Automatic Events: 30-Day Notice, Opt Out and What to Check (Dec 2026)",
+    description="Meta is upgrading eligible Pixels to the new automatic events experience after 30 days' notice unless you opt out. Meta's AI adds standard events such as Purchase from your Pixel traffic. Here's how it works and what to check.",
+    image=None,
+    takeaways=[
+      "Automatic events uses AI to identify conversion actions, such as purchases or leads, from website activity your Meta Pixel already reports, and adds them as standard events.",
+      "For existing Pixels that are auto-upgraded, Meta turns it on after 30 days' notice unless you opt out. This applies to eligible Pixels using the earlier “Track events automatically without code” feature.",
+      "Meta emails you when each new automatic event is ready. If you don't review it within seven days, it goes live.",
+      "Automatic Purchase events don't include purchase value or currency.",
+    ],
+    body="""
+<h2>What's happening</h2>
+<p>Advertisers reported notices from Meta in mid-December 2026 that <b>automatic events</b> would be switched on for their Pixels. Meta's Help Center explains: “For existing pixels that are auto-upgraded, Meta turns it on after 30 days' notice unless you opt out before then.”</p>
+<p>The upgrade applies to eligible Pixels using <b>Track events automatically without code</b>, the earlier version of automatic events. The notice names the Pixel and the date the setting turns on, so check yours in Events Manager.</p>
+
+<h2>How automatic events work</h2>
+<ul>
+<li>Your Pixel reports activity such as page views and clicks on links or buttons. With automatic events on, Meta's AI analyses this activity to identify actions that may match standard events, such as purchases or leads.</li>
+<li>For example, if someone selects “Buy now” and is taken to checkout, automatic events may identify that action as an Initiate checkout event.</li>
+<li>Meta notifies you by email when each new automatic event is ready to review. You have <b>seven days</b> to review it in Events Manager. If you take no action, it goes live when the seven days end.</li>
+<li>The feature adds standard events, not custom events.</li>
+</ul>
+
+<h2>What happens to your existing events</h2>
+<ul>
+<li>Events you set up are not changed or removed.</li>
+<li>If your event and an automatic event report the same action, deduplication is designed to keep your event and discard the matching automatic event.</li>
+<li>Automatic events may still report eligible actions your setup misses, so event counts can go up.</li>
+</ul>
+
+<h2>Things to watch</h2>
+<table class="tbl">
+<tr><th>Topic</th><th>What Meta says</th></tr>
+<tr><td>Purchase value</td><td>Automatic events don't include event parameters. Purchase events added this way have no purchase value or currency.</td></tr>
+<tr><td>Event counts</td><td>A higher event count does not always mean more unique conversions happened or that ad performance improved.</td></tr>
+<tr><td>Turning it off</td><td>Stops Meta adding new automatic events. Automatic events already added keep reporting until you delete them.</td></tr>
+</table>
+
+<h2>What to do now</h2>
+<ul>
+<li><b>Check Events Manager</b> for a notice on each Pixel and note the switch-on date.</li>
+<li><b>Decide per Pixel.</b> If your tracking is already complete and value-based, opting out keeps reporting clean. If your setup misses key actions, the feature may add useful signals.</li>
+<li><b>Review new events within seven days</b> of Meta's email, so nothing goes live without a check.</li>
+<li><b>Keep your own Purchase event</b> with value and currency if you optimise for value or ROAS. A solid Pixel and Conversions API setup is still the best foundation (see our <a href="gtm-tracking-implementation-with-claude.html">tracking guide</a>).</li>
+</ul>
+""",
+    faq=[
+      ("What are Meta automatic events?", "A feature that uses AI to identify conversion actions, such as purchases or leads, from activity your Meta Pixel already reports, and adds them as standard events without code."),
+      ("Will Meta turn on automatic events for my Pixel?", "For eligible existing Pixels using the earlier “Track events automatically without code” feature, Meta turns it on after 30 days' notice unless you opt out."),
+      ("How do I opt out of automatic events?", "In Events Manager. You can turn automatic events off for a Pixel at any time. Automatic events already added keep reporting until you delete them."),
+      ("Do automatic Purchase events include value?", "No. Automatic events don't include event parameters, so Purchase events added this way have no value or currency."),
+      ("Will automatic events change my existing events?", "No. Events you set up are not changed or removed, and deduplication keeps your event when both report the same action."),
+    ],
+    sources=[
+      ("Meta Business Help Center: About automatic events", "https://www.facebook.com/business/help/1292598407460746"),
+      ("Ads Uploader: Meta Ads updates, December 2026", "https://adsuploader.com/blog/meta-ads-updates"),
+    ],
+),
+dict(
     slug="google-ads-ai-max-workflow-updates-filters-final-url-suffix",
     date="2026-12-16",
     modified="2026-12-16",
