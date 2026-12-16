@@ -8,6 +8,56 @@
 
 POSTS = [
 dict(
+    slug="google-ads-ai-max-workflow-updates-filters-final-url-suffix",
+    date="2026-12-16",
+    modified="2026-12-16",
+    platform="Google Ads",
+    title="Google Ads rolls out 4 AI Max workflow updates",
+    seo_title="AI Max Workflow Updates: New Filters, Final URL Suffix Banner and More (Dec 2026)",
+    description="Google's Ads Liaison Ginny Marvin announced four AI Max workflow updates rolling out this week: new filters, a banner recommending Final URL suffix over tracking templates, live landing page links in reports, and faster text guidelines.",
+    image=None,
+    takeaways=[
+      "New filters let you quickly find campaigns using AI Max or text customization, with no need for naming or labelling workarounds.",
+      "When Final URL expansion or Page feeds are enabled, a banner guides you to use the Final URL suffix instead of a tracking template, to prevent tracking conflicts.",
+      "Links in Search terms and Asset reports now open the live landing pages, making expanded Final URLs easier to audit.",
+      "Text guidelines, which inform text customization, now take effect faster, with smoother asset previews. A Final URL expansion filter is coming soon.",
+    ],
+    body="""
+<h2>What Google announced</h2>
+<p>Ginny Marvin, Google's Ads Product Liaison, announced on LinkedIn and X that Google is rolling out four workflow updates this week to make AI Max campaigns easier to manage. She said each one was directly informed by advertiser feedback.</p>
+
+<h2>The four updates</h2>
+<ol>
+<li><b>New filters for AI Max and text customization.</b> You can now quickly find campaigns that use AI Max or text customization, without relying on campaign names or labels.</li>
+<li><b>A Final URL suffix banner.</b> To prevent tracking conflicts, a proactive banner guides you to use the <b>Final URL suffix</b> instead of a <b>tracking template</b> when Final URL expansion or Page feeds are enabled.</li>
+<li><b>Live landing page links in reports.</b> Links in the Search terms and Asset reports now open the live landing pages, so expanded Final URLs are easier to audit. Campaign filters also now stay consistent.</li>
+<li><b>Faster text guidelines.</b> Backend updates mean text guidelines, which inform text customization, take effect faster, with smoother asset previews.</li>
+</ol>
+<p>Marvin also shared that a <b>Final URL expansion filter</b> is coming soon.</p>
+
+<h2>Why the tracking change matters</h2>
+<p>With Final URL expansion or Page feeds, Google can send people to landing pages you didn't set as the final URL. A tracking template built around a specific URL can conflict with that. A Final URL suffix only appends parameters (such as UTM tags) to whichever landing page is used, which is why Google is now recommending it for these campaigns.</p>
+
+<h2>What advertisers should do</h2>
+<ul>
+<li><b>Audit tracking first.</b> If you use Final URL expansion or Page feeds, check whether your campaigns rely on a tracking template, and test moving parameters to the Final URL suffix.</li>
+<li><b>Use the new filters.</b> Build a quick view of every campaign using AI Max or text customization to review settings in one place.</li>
+<li><b>Check expanded URLs.</b> Click through the landing pages in the Search terms and Asset reports and exclude pages that don't convert.</li>
+<li><b>Review text guidelines.</b> Since changes now apply faster, it's a good time to tighten brand and wording rules for text customization.</li>
+</ul>
+<p>More on AI Max: <a href="google-ads-ai-max-feature-performance-search-insights.html">feature-level performance in Search insights</a> and <a href="google-ai-max-search-term-matchtype.html">the {search_term_matchtype} parameter</a>.</p>
+""",
+    faq=[
+      ("What are the new AI Max workflow updates?", "New filters for AI Max and text customization, a banner recommending Final URL suffix over tracking templates, live landing page links in Search terms and Asset reports, and faster text guidelines."),
+      ("Should I use a tracking template or Final URL suffix with AI Max?", "When Final URL expansion or Page feeds are enabled, Google's new banner guides you to use the Final URL suffix instead of a tracking template, to prevent tracking conflicts."),
+      ("Is there a filter for Final URL expansion?", "Not yet. Google's Ads Liaison said a Final URL expansion filter is coming soon."),
+      ("Who announced the updates?", "Ginny Marvin, Google's Ads Product Liaison, on LinkedIn and X."),
+    ],
+    sources=[
+      ("Google Ads Liaison on X", "https://x.com/adsliaison/status/2132884043796553863"),
+    ],
+),
+dict(
     slug="chatgpt-ads-chinese-brands-bluemedia-meetsocial-tec-do",
     date="2026-12-15",
     modified="2026-12-15",
