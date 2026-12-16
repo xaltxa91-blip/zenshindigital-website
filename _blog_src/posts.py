@@ -8,6 +8,62 @@
 
 POSTS = [
 dict(
+    slug="google-ads-ai-mode-ai-overviews-brazil-mexico",
+    date="2026-12-16",
+    modified="2026-12-16",
+    platform="Google Ads",
+    title="Google brings ads in AI Mode and AI Overviews to Brazil and Mexico",
+    seo_title="Google Ads in AI Mode and AI Overviews Now in Brazil and Mexico (Dec 2026)",
+    description="Google's VP of Global Ads Dan Taylor announced on December 16, 2026 that ads in AI Mode and AI Overviews are coming to users in Brazil and Mexico, the first markets beyond the English-language expansion. Existing Search, Shopping and PMax campaigns are eligible.",
+    image=None,
+    takeaways=[
+      "Dan Taylor, VP of Global Ads at Google, announced on December 16, 2026 that Google is bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico.",
+      "Until now, ads in AI Mode had expanded to English-language markets. Portuguese and Spanish are the main languages in Brazil and Mexico.",
+      "Existing Search, Shopping and Performance Max campaigns can serve there without advertisers turning anything on.",
+      "The UK, also planned for Q4 2026, was not part of this announcement.",
+    ],
+    body="""
+<h2>What Google announced</h2>
+<p>On December 16, 2026, <b>Dan Taylor</b>, Vice President of Global Ads at Google, wrote on X: “Today: We're bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico!” He described it as part of taking Google's AI Search monetization footprint global.</p>
+
+<h2>How we got here</h2>
+<table class="tbl">
+<tr><th>When</th><th>What happened</th></tr>
+<tr><td>October 28, 2026</td><td>Google scaled English-language ads in AI Mode to 10 more countries: Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore. It said it planned to expand to Brazil, Mexico and the UK in Q4 2026.</td></tr>
+<tr><td>December 16, 2026</td><td>Ads in AI Mode and AI Overviews come to users in Brazil and Mexico.</td></tr>
+<tr><td>Still to come</td><td>The UK, also planned for Q4 2026, wasn't part of this announcement.</td></tr>
+</table>
+
+<h2>Why it matters</h2>
+<p>Brazil and Mexico are the first markets in this expansion where English isn't the main language: Portuguese is spoken in Brazil and Spanish in Mexico. Google hasn't detailed which languages the ads run in, so check your own campaigns and reports.</p>
+
+<h2>Which campaigns are eligible</h2>
+<ul>
+<li>Existing <b>Search, Shopping and Performance Max</b> campaigns can serve in AI Mode and AI Overviews without new setup.</li>
+<li>Broad match, AI Max and Performance Max can match to longer, exploratory questions.</li>
+<li>Exact and phrase match are eligible when the query shows direct commercial intent (see <a href="google-ads-exact-phrase-match-ai-overviews-ai-mode.html">our article</a>).</li>
+</ul>
+
+<h2>What advertisers should do</h2>
+<ul>
+<li><b>Check your search terms</b> in Brazil and Mexico over the coming weeks for new, longer queries.</li>
+<li><b>Review negatives</b> so ads don't appear on conversational queries that don't fit your business.</li>
+<li><b>Prepare your feeds and assets</b> in Portuguese and Spanish, since AI formats rely on product data and landing pages.</li>
+<li><b>Watch performance by market</b>, since placements in AI Mode and AI Overviews are included in standard reporting.</li>
+</ul>
+""",
+    faq=[
+      ("Are Google ads available in AI Mode in Brazil and Mexico?", "Yes. Google's VP of Global Ads Dan Taylor announced on December 16, 2026 that Google is bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico."),
+      ("Do I need a new campaign for AI Mode ads?", "No. Existing Search, Shopping and Performance Max campaigns can serve there without advertisers turning anything on."),
+      ("Are AI Mode ads in Spanish and Portuguese?", "Google hasn't detailed the languages. Brazil and Mexico are the first markets in this expansion where English isn't the main language."),
+      ("Is the UK included?", "Not in this announcement. Google had planned Brazil, Mexico and the UK for Q4 2026."),
+    ],
+    sources=[
+      ("Search Engine Roundtable: Google brings ads to AI Mode and AI Overviews in Brazil and Mexico", "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"),
+      ("PPC Land: Advertisers in 10 more countries can't opt out of Google's AI Mode ads", "https://ppc.land/advertisers-in-10-more-countries-cant-opt-out-of-googles-ai-mode-ads/"),
+    ],
+),
+dict(
     slug="meta-pixel-automatic-events-opt-out-30-days",
     date="2026-12-16",
     modified="2026-12-16",
