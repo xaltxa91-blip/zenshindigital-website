@@ -8,6 +8,125 @@
 
 POSTS = [
 dict(
+    slug="google-ads-smart-bidding-exploration-shopping-portfolios-january-18",
+    date="2026-12-20",
+    modified="2026-12-20",
+    platform="Google Ads",
+    title="Smart Bidding Exploration comes to Shopping portfolios on January 18",
+    seo_title="Smart Bidding Exploration for Shopping Portfolios from Jan 18, 2027: What to Check",
+    description="From January 18, 2027, Shopping campaigns in a Google Ads portfolio bid strategy with Smart Bidding Exploration on will inherit its target ROAS tolerance. A 200% target with 10% tolerance becomes 180% for Shopping too.",
+    image=None,
+    takeaways=[
+      "From January 18, 2027, Shopping campaigns in portfolio bid strategies will use the portfolio's Smart Bidding Exploration settings, including its target ROAS tolerance.",
+      "Today, portfolio-level Exploration only affects Search campaigns.",
+      "Example: a portfolio with a 200% target ROAS and 10% tolerance applies an effective 180% target to both Search and Shopping.",
+      "To avoid it, move Shopping campaigns to another bid strategy, or switch Exploration off in the portfolio, which also turns it off for Search.",
+    ],
+    body="""
+<h2>What's changing</h2>
+<p>Google emailed affected advertisers that <b>Smart Bidding Exploration will apply to Shopping campaigns</b> that use portfolio bid strategies, starting <b>January 18, 2027</b>. PPC News Feed reported the email on December 17, 2026, and Search Engine Land covered it.</p>
+<p>From that date, Shopping campaigns in a portfolio will use the portfolio's Exploration settings, including its target ROAS tolerance. Currently, the portfolio setting only affects Search campaigns. Shopping campaigns using standard (campaign-level) bid strategies aren't affected.</p>
+
+<h2>How the maths works</h2>
+<p>Smart Bidding Exploration lowers your target ROAS by the tolerance you choose, between 5% and 30%, so Google can bid more on queries it would otherwise pass over. Google's own example: with a 200% target ROAS and a 10% tolerance, the effective average target ROAS is 180%.</p>
+<table class="tbl">
+<tr><th>Portfolio setting</th><th>Search today</th><th>Shopping today</th><th>Shopping from Jan 18</th></tr>
+<tr><td>200% tROAS, 10% tolerance</td><td>180%</td><td>200%</td><td>180%</td></tr>
+</table>
+
+<h2>What Google says could happen</h2>
+<p>According to the email, traffic, cost and conversions may change for the affected Shopping campaigns, and their ROAS may land below the portfolio target.</p>
+
+<h2>How to avoid it</h2>
+<ul>
+<li><b>Move Shopping campaigns</b> out of the portfolio to another bid strategy before January 18.</li>
+<li><b>Or switch Exploration off</b> in the portfolio settings. This also turns it off for the Search campaigns in that portfolio.</li>
+</ul>
+
+<h2>What to do before January 18</h2>
+<ul>
+<li><b>List your portfolios</b> that use Smart Bidding Exploration and check which contain Shopping campaigns.</li>
+<li><b>Decide per portfolio</b> whether a lower effective ROAS for Shopping fits your margins.</li>
+<li><b>Check the bid strategy report</b> after the change: Google shows the effective ROAS target there.</li>
+<li><b>Tell clients or finance</b> that Shopping ROAS may shift from mid-January for a reason unrelated to performance.</li>
+</ul>
+<p>Related: <a href="google-ads-ai-max-feature-performance-search-insights.html">AI Max feature performance in Search insights</a>.</p>
+""",
+    faq=[
+      ("What changes for Shopping campaigns on January 18, 2027?", "Shopping campaigns in a portfolio bid strategy with Smart Bidding Exploration on will inherit the portfolio's target ROAS tolerance. Today it only applies to Search."),
+      ("How does the ROAS tolerance work?", "It lowers your target by the tolerance you choose. A 200% target ROAS with a 10% tolerance gives an effective target of 180%."),
+      ("Are all Shopping campaigns affected?", "No. Only Shopping campaigns in portfolio bid strategies that have Exploration switched on. Campaigns with standard bid strategies aren't affected."),
+      ("How can I avoid the change?", "Move Shopping campaigns to another bid strategy, or switch Exploration off in the portfolio, which also turns it off for Search."),
+    ],
+    sources=[
+      ("Search Engine Land: Google expands Smart Bidding Exploration to Shopping campaigns", "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597"),
+      ("PPC News Feed: Smart Bidding Exploration to affect Shopping campaigns in 2027", "https://ppcnewsfeed.com/ppc-news/2026-12/smart-bidding-exploration-to-affect-shopping-campaigns-2027/"),
+      ("Google Ads Help: About Smart Bidding Exploration", "https://support.google.com/google-ads/answer/16294612"),
+    ],
+),
+dict(
+    slug="openai-chatgpt-for-marketing-plugin",
+    date="2026-12-20",
+    modified="2026-12-20",
+    platform="AI Agents",
+    title="OpenAI launches ChatGPT for Marketing",
+    seo_title="ChatGPT for Marketing: OpenAI's Marketing Plugin Explained (Dec 2026)",
+    description="OpenAI launched ChatGPT for Marketing on December 18, 2026: a Marketing plugin that learns your brand guidelines, research and past campaigns, connects to dozens of tools like Canva, HubSpot and Supermetrics, and drafts briefs, emails, ads and videos.",
+    image=None,
+    takeaways=[
+      "OpenAI introduced ChatGPT for Marketing and a Marketing plugin on December 18, 2026.",
+      "The plugin draws on your customer research, brand guidelines and past campaigns to help plan, create and measure campaigns.",
+      "It connects to dozens of tools, including Canva, Figma, Adobe, HubSpot, Semrush, Ahrefs, Supermetrics, Shopify and Mailchimp.",
+      "Availability varies by plan, region and workspace settings.",
+    ],
+    body="""
+<h2>What OpenAI launched</h2>
+<p>On December 18, 2026, OpenAI introduced <b>ChatGPT for Marketing</b>. According to OpenAI, “the new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one.” It follows the launch of ChatGPT for Sales a month earlier.</p>
+
+<h2>How to get started</h2>
+<ol>
+<li>Install the Marketing plugin and connect your tools.</li>
+<li>Build your brand identity in a marketing <b>Space</b>: point ChatGPT to your brand guidelines, templates and past campaigns.</li>
+<li>Review what it finds and choose what to save. Each time you use the plugin, it pulls in that context to keep work on brand.</li>
+</ol>
+
+<h2>The six workflow stages</h2>
+<table class="tbl">
+<tr><th>Stage</th><th>Example tools named by OpenAI</th></tr>
+<tr><td>Gather brand guidelines and assets</td><td>Dropbox, Brandfolder, Notion, Slack</td></tr>
+<tr><td>Research customers and markets</td><td>Ahrefs, Semrush, SurveyMonkey, Brandwatch</td></tr>
+<tr><td>Plan campaigns and write briefs</td><td>Asana, Airtable, monday.com, Gamma</td></tr>
+<tr><td>Design visuals and landing pages</td><td>Adobe Creative Cloud, Canva, Figma, Framer</td></tr>
+<tr><td>Create videos, audio and ads</td><td>CapCut, Adobe Express, HeyGen, Runway</td></tr>
+<tr><td>Manage channels and measure results</td><td>HubSpot, Salesforce Marketing Cloud, Supermetrics, Mailchimp, Shopify</td></tr>
+</table>
+
+<h2>What it can create</h2>
+<p>Campaign briefs, on-brand emails, ads and videos. After launch, OpenAI says you can compare results with tools like Adobe Customer Journey Analytics and Supermetrics.</p>
+
+<h2>Availability</h2>
+<p>Availability varies by plan, region and workspace settings. Admins can manage it from OpenAI's admin controls.</p>
+
+<h2>What this means for marketers</h2>
+<ul>
+<li><b>Context is the advantage.</b> The output is only as good as the brand guidelines, research and past campaigns you give it. Clean, up-to-date brand documents matter.</li>
+<li><b>Test it on a real brief.</b> Compare a ChatGPT-drafted brief and ad concepts with your usual process for speed and quality.</li>
+<li><b>Keep human review.</b> Check claims, offers and tone before anything goes live, especially for paid ads that must follow platform policies.</li>
+<li><b>Watch the ecosystem.</b> With ChatGPT Ads, Business Agents and now a marketing workspace, OpenAI is building a full marketing stack. See our coverage of <a href="chatgpt-ads-3-billion-run-rate-cyber-monday.html">ChatGPT Ads' $3B run rate</a>.</li>
+</ul>
+""",
+    faq=[
+      ("What is ChatGPT for Marketing?", "OpenAI's offering for marketing teams, launched December 18, 2026. Its Marketing plugin connects ChatGPT to your tools and uses your research, brand guidelines and past campaigns to help plan, create and measure campaigns."),
+      ("Which tools does ChatGPT for Marketing connect to?", "Dozens, including Canva, Figma, Adobe, HubSpot, Semrush, Ahrefs, Supermetrics, Shopify and Mailchimp."),
+      ("What can it create?", "Campaign briefs, on-brand emails, ads and videos."),
+      ("Who can use ChatGPT for Marketing?", "Availability varies by plan, region and workspace settings."),
+    ],
+    sources=[
+      ("OpenAI: Market beyond your means (ChatGPT for Marketing)", "https://openai.com/index/market-beyond-your-means/"),
+      ("CMSWire: OpenAI launches ChatGPT for Marketing with plugin for HubSpot, Canva and more", "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/"),
+    ],
+),
+dict(
     slug="google-ads-ai-mode-ai-overviews-brazil-mexico",
     date="2026-12-16",
     modified="2026-12-16",
