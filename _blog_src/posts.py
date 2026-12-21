@@ -8,6 +8,65 @@
 
 POSTS = [
 dict(
+    slug="meta-muse-interests-connector-facebook-instagram-ads",
+    date="2026-12-21",
+    modified="2026-12-21",
+    platform="Meta Ads",
+    title="Meta's Muse AI chats will shape Facebook and Instagram ads",
+    seo_title="Meta Muse Interests Connector: AI Chat Summaries for Ads from March 31",
+    description="Meta's new Interests connector lets its Muse AI agent share a summary of users' interests and shopping preferences with Instagram and Facebook. It's on by default for new users, and Meta says it won't use it for ads before March 31.",
+    image=None,
+    takeaways=[
+      "Meta announced Interests on December 18, 2026: an optional Muse connector that shares a summary of users' interests and shopping preferences with Meta's other apps, including Instagram and Facebook.",
+      "Only the summary is shared, not the full conversations.",
+      "Interests is enabled by default for new Muse users who have other profiles in their Meta Account. Existing users opt in.",
+      "Meta says it will not use Interests to personalise ads any earlier than March 31.",
+    ],
+    body="""
+<h2>What Meta announced</h2>
+<p>On December 18, 2026, Meta announced <b>Interests</b>, which it describes as an “optional new connector” for <b>Muse</b>, its AI agent. Interests lets Muse share a user's interests with Meta's other apps, including Instagram and Facebook, to personalise content, shopping recommendations and ads. It is rolling out to most regions over the coming days.</p>
+
+<h2>How it works</h2>
+<ol>
+<li>When the connector is on, Muse compiles “a summary of your interests and shopping preferences” from what people say in conversation.</li>
+<li>Only that summary is shared with profiles in the user's Meta Account, “not your entire conversation”.</li>
+<li>Instagram and Facebook can then use it for more relevant Reels, shopping recommendations and ads.</li>
+</ol>
+<p>Meta's example: someone who has been asking Muse about hiking might see more Reels about scenic trails or ads about hiking gear.</p>
+
+<h2>Defaults and controls</h2>
+<table class="tbl">
+<tr><th>Topic</th><th>What Meta says</th></tr>
+<tr><td>Default</td><td>Enabled by default for new users who have other profiles in their Meta Account; existing users can turn it on</td></tr>
+<tr><td>What's shared</td><td>A summary of interests and shopping preferences, not the full conversations</td></tr>
+<tr><td>Controls</td><td>Users can see and edit their interests, create rules, ask Muse to remove an interest, or disable Interests at any time</td></tr>
+<tr><td>Ads</td><td>Not used to personalise ads any earlier than March 31</td></tr>
+<tr><td>Regions</td><td>Available in most regions</td></tr>
+</table>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>AI conversations become a targeting signal.</b> From March 31 at the earliest, what people tell Meta's AI agent can influence which ads they see on Facebook and Instagram.</li>
+<li><b>No new targeting option.</b> Meta hasn't announced a way to target Muse interests directly. Expect it to feed Meta's delivery system, as other signals do.</li>
+<li><b>Creative and catalogue matter more.</b> If people describe detailed needs to Muse, ads that match specific use cases and products are more likely to benefit.</li>
+<li><b>Watch privacy reactions.</b> The feature has drawn attention for being on by default for new users, so regulation and user opt-outs could limit its reach, especially in Europe.</li>
+</ul>
+<p>Related: <a href="meta-pixel-automatic-events-opt-out-30-days.html">Meta's automatic events for Pixels</a> and <a href="eu-general-court-meta-behavioural-ads-consent-ruling.html">the EU court ruling on Meta's behavioural ads</a>.</p>
+""",
+    faq=[
+      ("What is Meta's Muse Interests connector?", "An optional connector, announced on December 18, 2026, that lets Meta's Muse AI agent share a summary of a user's interests and shopping preferences with Instagram and Facebook."),
+      ("Does Meta share full Muse conversations?", "No. Meta says only a summary of interests is shared, not the entire conversation."),
+      ("When will Muse Interests be used for ads?", "Meta says it will not use Interests to personalise ads any earlier than March 31."),
+      ("Is Muse Interests on by default?", "Yes for new Muse users who have other profiles in their Meta Account. Users can disable it at any time."),
+      ("Can advertisers target Muse interests?", "Meta hasn't announced a direct targeting option. The summaries feed personalisation on Meta's apps."),
+    ],
+    sources=[
+      ("Meta (Muse blog): Introducing Interests", "https://muse.ai/blog/muse-interests-connector"),
+      ("Engadget: Meta can use your Muse conversations to personalize ads on Facebook and Instagram", "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"),
+      ("The Next Web: Meta's Muse will share your interests with Facebook and Instagram for ads", "https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads"),
+    ],
+),
+dict(
     slug="google-ads-smart-bidding-exploration-shopping-portfolios-january-18",
     date="2026-12-20",
     modified="2026-12-20",
