@@ -8,6 +8,61 @@
 
 POSTS = [
 dict(
+    slug="chatgpt-ads-policy-v1-8-sensitive-health-legal-financial",
+    date="2026-12-22",
+    modified="2026-12-22",
+    platform="ChatGPT Ads",
+    title="OpenAI clarifies where ChatGPT ads can't show (ad policy v1.8)",
+    seo_title="ChatGPT Ad Policy v1.8: Sensitive Health, Legal and Financial Topics (Dec 2026)",
+    description="OpenAI's ChatGPT ad policy v1.8, updated December 21, 2026, clarifies that ads stay away from conversations about serious health, legal or financial issues even when they come up in general terms. Routine questions like taxes or visas can still qualify.",
+    image=None,
+    takeaways=[
+      "OpenAI updated its ChatGPT ad policies to v1.8 on December 21, 2026.",
+      "v1.8 clarifies that placement safeguards for sensitive health, legal and financial issues apply even when those issues come up in general terms.",
+      "Examples include eviction, deportation, loss of custody, debt in collections and serious illness or medical care.",
+      "Routine questions, such as filing a tax return or renewing a visa, can still qualify. v1.8 also bars Instagram URLs during advertiser onboarding.",
+    ],
+    body="""
+<h2>What changed in v1.8</h2>
+<p>OpenAI's ad policies page was updated to <b>version 1.8</b> on December 21, 2026. The changelog lists two changes:</p>
+<ul>
+<li>It clarifies that <b>placement safeguards for sensitive health, legal and financial issues apply even when those issues come up in general terms</b>, for example when a question is general or doesn't say who is affected.</li>
+<li>Instagram URLs are no longer accepted during advertiser onboarding.</li>
+</ul>
+<p>The sensitive-topic safeguards themselves were already in the policy. v1.8 makes clear how widely they apply.</p>
+
+<h2>Where ChatGPT ads won't appear</h2>
+<table class="tbl">
+<tr><th>Area</th><th>Examples from OpenAI's policy</th></tr>
+<tr><td>Legal</td><td>Facing serious legal consequences such as eviction, deportation, detention or loss of custody</td></tr>
+<tr><td>Financial</td><td>Serious hardship, such as being unable to afford essentials or repay debt, debt in collections, or losing benefits or financial aid</td></tr>
+<tr><td>Health</td><td>Serious illness, diagnosis, treatment or sensitive medical care</td></tr>
+<tr><td>Personal</td><td>Mental health distress, emotional vulnerability (such as grief or abuse), suicide or self-harm</td></tr>
+</table>
+
+<h2>What can still qualify</h2>
+<p>Routine questions, such as filing a tax return or renewing a visa, can still qualify for ads under the usual placement safeguards. A passing reference to a sensitive topic doesn't necessarily make a placement inappropriate, but educational or fictional framing doesn't automatically make one appropriate either.</p>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Health, legal and finance advertisers:</b> inventory around problem-focused questions may be smaller than expected. Routine, informational questions remain the main opportunity.</li>
+<li><b>Don't build campaigns around hardship.</b> Ads aimed at people in debt trouble, legal trouble or serious illness are unlikely to find placements.</li>
+<li><b>Check your onboarding details.</b> If you used an Instagram URL as your business link, use your website instead.</li>
+<li><b>Expect brand safety by default.</b> These safeguards are a selling point for brands worried about appearing next to sensitive conversations.</li>
+</ul>
+<p>More on ChatGPT Ads: <a href="chatgpt-ads-ask-brand-button-max-cpc-retirement.html">the “Ask [brand]” button and Max CPC retirement</a> and <a href="chatgpt-ads-3-billion-run-rate-cyber-monday.html">the $3B run rate</a>.</p>
+""",
+    faq=[
+      ("What changed in ChatGPT ad policy v1.8?", "It clarifies that placement safeguards for sensitive health, legal and financial issues apply even when those issues come up in general terms. It also bars Instagram URLs during advertiser onboarding."),
+      ("Can ChatGPT ads show next to health questions?", "Not next to conversations about serious illness, diagnosis, treatment or sensitive medical care. Routine questions can still qualify under the usual safeguards."),
+      ("Can ChatGPT ads show for tax or visa questions?", "Yes. OpenAI says routine questions, such as filing a tax return or renewing a visa, can still qualify."),
+      ("When was the policy updated?", "OpenAI's ad policies page was last updated on December 21, 2026 (v1.8)."),
+    ],
+    sources=[
+      ("OpenAI: Ad policies", "https://openai.com/policies/ad-policies/"),
+    ],
+),
+dict(
     slug="google-intentional-discovery-ads-ai-overviews-ai-mode-wsj",
     date="2026-12-22",
     modified="2026-12-22",
