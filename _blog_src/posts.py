@@ -8,6 +8,71 @@
 
 POSTS = [
 dict(
+    slug="google-intentional-discovery-ads-ai-overviews-ai-mode-wsj",
+    date="2026-12-22",
+    modified="2026-12-22",
+    platform="Google Ads",
+    title="Google plans “Intentional Discovery” ads that explain why your product fits",
+    seo_title="Google Intentional Discovery Ads in AI Overviews and AI Mode: What the WSJ Reported",
+    description="According to the Wall Street Journal, Google plans a confidential test of Intentional Discovery: a conversational Sponsored section in AI answers where Gemini explains why a product fits a broad query. Google is also testing new ad positions, formats and metrics for AI search.",
+    image=None,
+    takeaways=[
+      "The Wall Street Journal reported on December 22, 2026, based on Google documents, that Google is testing new ad formats inside AI Overviews and AI Mode.",
+      "Google plans a confidential test of “Intentional Discovery”, aimed at people seeking general advice before they know which brand or product they want.",
+      "It adds a conversational Sponsored section to AI answers, where Gemini explains why a product fits the query and suggests follow-up questions.",
+      "Google also plans reporting tests, including crediting ads that were seen but not clicked when the user buys later. Not confirmed: launch date, markets or how advertisers will buy it.",
+    ],
+    body="""
+<h2>What the Wall Street Journal reported</h2>
+<p>On December 22, 2026, the <b>Wall Street Journal</b> reported that Google is testing changes to ads in AI Overviews and AI Mode to improve click-through, based on documents the Journal saw. Search Engine Roundtable and other outlets covered the report.</p>
+<p>According to the report, Google is trying:</p>
+<ul>
+<li>Different ad positions within an AI answer</li>
+<li>Different text formats and product carousels</li>
+<li>How much of an ad should be in Google's voice versus the advertiser's</li>
+</ul>
+
+<h2>Intentional Discovery</h2>
+<p>A Google slide deck seen by the Journal describes a planned confidential test of <b>Intentional Discovery</b>, a new ad product that helps brands reach people seeking more general advice, before they know which brand or product they want.</p>
+<p>It adds a conversational <b>Sponsored</b> section to AI answers. Gemini explains why a product fits the query and suggests follow-up questions.</p>
+
+<h2>New metrics</h2>
+<p>The report says Google also plans two reporting tests:</p>
+<ul>
+<li>Crediting ads that were <b>seen but not clicked</b> when the user buys later.</li>
+<li>Comparing ad performance in AI search against standard search.</li>
+</ul>
+
+<h2>Why Google is doing this</h2>
+<p>Search revenue growth slowed in 2026, and Google's chief business officer Philipp Schindler partly attributed it to lower monetization in AI Mode. Earlier in December, Google's Nick Fox said Google is <a href="google-rebuilding-search-ads-ai-early-research-pilot.html">rebuilding search ads for AI and piloting ads for early research questions</a>. Intentional Discovery fits that direction.</p>
+
+<h2>What is not confirmed</h2>
+<ul>
+<li>Google hasn't announced Intentional Discovery publicly. The details come from documents seen by the WSJ.</li>
+<li>No launch date, markets, pricing or advertiser requirements have been shared.</li>
+</ul>
+
+<h2>What this means for advertisers</h2>
+<ul>
+<li><b>Your product data may shape the ad.</b> If Gemini explains why a product fits, it will likely draw on your feed, landing pages and reviews. Keep them clear and accurate.</li>
+<li><b>Upper-funnel search is coming.</b> Ads for people who haven't chosen a brand yet would make Search more like discovery advertising.</li>
+<li><b>Measurement may change.</b> Credit for ads seen but not clicked would change how AI search ads are valued, so watch how Google reports it.</li>
+<li><b>Prepare, don't rush.</b> Nothing can be bought yet. Strong feeds, assets and broad match or AI Max tests are the practical steps now.</li>
+</ul>
+<p>Related: <a href="google-ads-exact-phrase-match-ai-overviews-ai-mode.html">exact and phrase match in AI Overviews and AI Mode</a> and <a href="google-ads-ai-mode-ai-overviews-brazil-mexico.html">AI Mode ads in Brazil and Mexico</a>.</p>
+""",
+    faq=[
+      ("What is Google's Intentional Discovery?", "According to Google documents seen by the Wall Street Journal, a planned confidential test of a new ad product: a conversational Sponsored section in AI answers where Gemini explains why a product fits a broad query."),
+      ("Is Intentional Discovery live?", "No. It's described as a planned confidential test. Google hasn't announced it publicly or shared a launch date."),
+      ("Will Google credit ads that weren't clicked?", "The WSJ report says Google plans to test crediting ads that were seen but not clicked when the user buys later."),
+      ("What should advertisers do?", "Keep product feeds, landing pages and assets accurate and clear, and test broad match or AI Max, which already reach AI Overviews and AI Mode."),
+    ],
+    sources=[
+      ("Search Engine Roundtable: Report: Google is testing new ad formats in AI Mode and AI Overviews", "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"),
+      ("Aju Press: report on Google's AI search ads", "https://www.ajupress.com/view/20261222105400613"),
+    ],
+),
+dict(
     slug="meta-muse-interests-connector-facebook-instagram-ads",
     date="2026-12-21",
     modified="2026-12-21",
